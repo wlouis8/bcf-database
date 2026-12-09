@@ -9,6 +9,8 @@ Source Excel files are kept unmodified in `raw/`.
 
 ## Dashboard
 
+**Live: https://wlouis8.github.io/bcf-database/dashboard/** (served by GitHub Pages from `main`).
+
 `dashboard/index.html` is a self-contained HTML dashboard over the two CSVs
 (open it directly in a browser — no server needed): national overview, income,
 expenditure, an interactive choropleth map with £-per-head figures, a per-HWB
