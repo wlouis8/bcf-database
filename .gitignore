@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+.claude/
+# Archived ONS detailed time series: only MYEB1 (2018 boundaries) is used by the dashboard.
+# Re-download the full zip from ONS if needed (see README).
+raw/population/ukdetailedtimeseries20012018.zip
+raw/population/ukdetailedtimeseries20012018/*
+!raw/population/ukdetailedtimeseries20012018/MYEB1_detailed_population_estimates_series_UK_(2018).csv

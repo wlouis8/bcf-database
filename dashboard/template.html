@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Better Care Fund — England dashboard 2015-16 to 2026-27</title>
+<style>
+:root{
+  --page:#f4f8f9; --surface:#ffffff;
+  --ink:#16323c; --ink2:#4c5e66; --muted:#7f8b91;
+  --grid:#e5eaec; --axis:#c3ccd1; --border:rgba(22,50,60,.10);
+  --brand:#2A7A8C; --brand-dark:#1C5A78;
+  /* validated categorical palette (light surface) */
+  --s-purple:#913f83; --s-green:#52933b; --s-royal:#3b5eb2; --s-lblue:#49bbda;
+  --s-sea:#48a77e; --s-mblue:#448fcd; --s-lime:#a8b540; --s-teal:#026f99;
+  --nodata:#e8ebed;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--page);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px 60px}
+/* ── masthead (logo motif in CSS) ── */
+header{background:var(--surface);border-bottom:1px solid var(--grid)}
+.mast{max-width:1180px;margin:0 auto;padding:26px 20px 18px}
+.mast h1{color:var(--brand);font-size:30px;font-weight:700;letter-spacing:-.3px}
+.mast .rule{height:3px;background:var(--brand);opacity:.85;margin:10px 0 8px;max-width:520px}
+.mast .squares{display:flex;gap:6px;margin-bottom:10px}
+.mast .squares span{width:34px;height:20px;display:block}
+.mast p{color:var(--ink2);font-size:14px}
+/* ── tabs ── */
+nav{display:flex;gap:2px;margin:18px 0 22px;flex-wrap:wrap;border-bottom:2px solid var(--grid)}
+nav button{appearance:none;border:0;background:none;font:inherit;font-size:15px;font-weight:600;
+  color:var(--ink2);padding:9px 16px;cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-2px}
+nav button:hover{color:var(--brand)}
+nav button[aria-selected="true"]{color:var(--brand);border-bottom-color:var(--brand)}
+main section{display:none}
+main section.active{display:block}
+/* ── cards & layout ── */
+.card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:18px 20px;margin-bottom:18px}
+.card h3{font-size:16px;font-weight:650;margin-bottom:2px}
+.card .sub{color:var(--muted);font-size:13px;margin-bottom:12px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:900px){.grid2{grid-template-columns:1fr}}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-bottom:18px}
+.tile{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:14px 16px}
+.tile .lab{color:var(--ink2);font-size:13px}
+.tile .val{font-size:27px;font-weight:600;margin-top:2px}
+.tile .note{color:var(--muted);font-size:12px;margin-top:2px}
+/* ── filter row ── */
+.filters{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-bottom:16px}
+.filters label{font-size:13px;color:var(--ink2);font-weight:600;display:flex;gap:7px;align-items:center}
+select,input[type=search]{font:inherit;font-size:14px;padding:5px 8px;border:1px solid var(--axis);
+  border-radius:7px;background:var(--surface);color:var(--ink);max-width:300px}
+input[type=range]{accent-color:var(--brand)}
+.seg{display:inline-flex;border:1px solid var(--axis);border-radius:7px;overflow:hidden}
+.seg button{appearance:none;border:0;background:var(--surface);font:inherit;font-size:13px;font-weight:600;
+  color:var(--ink2);padding:5px 12px;cursor:pointer}
+.seg button+button{border-left:1px solid var(--axis)}
+.seg button[aria-pressed="true"]{background:var(--brand);color:#fff}
+/* ── legend ── */
+.legend{display:flex;gap:14px;flex-wrap:wrap;margin:8px 0 4px;font-size:13px;color:var(--ink2)}
+.legend .it{display:flex;align-items:center;gap:6px}
+.legend .sw{width:12px;height:12px;border-radius:3px;display:inline-block}
+.legend .ln{width:16px;height:0;border-top:3px solid;border-radius:2px;display:inline-block}
+/* ── charts ── */
+.chart{width:100%}
+.chart svg{display:block;width:100%;height:auto}
+svg text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.tick{fill:var(--muted);font-size:11.5px;font-variant-numeric:tabular-nums}
+.dlab{fill:var(--ink2);font-size:11.5px}
+.gl{stroke:var(--grid);stroke-width:1}
+.ax{stroke:var(--axis);stroke-width:1}
+.note{color:var(--muted);font-size:12.5px;margin-top:8px}
+.warn{background:#fdf6ec;border:1px solid #f0dfc0;border-radius:8px;padding:10px 14px;font-size:13.5px;color:#6b4c12;margin-bottom:16px}
+/* ── tooltip ── */
+#tip{position:fixed;pointer-events:none;background:var(--surface);border:1px solid var(--border);
+  border-radius:8px;box-shadow:0 4px 16px rgba(22,50,60,.14);padding:9px 12px;font-size:13px;
+  z-index:50;display:none;max-width:290px}
+#tip .t-title{font-weight:650;margin-bottom:4px}
+#tip .t-row{display:flex;align-items:center;gap:7px;margin-top:2px}
+#tip .t-key{width:14px;height:0;border-top:3px solid;border-radius:2px;flex:none}
+#tip .t-val{font-weight:650;font-variant-numeric:tabular-nums}
+#tip .t-lab{color:var(--ink2)}
+#tip .t-note{color:var(--muted);font-size:12px;margin-top:4px}
+/* ── map ── */
+.map-wrap{position:relative}
+.map-wrap path.area{stroke:#fff;stroke-width:.7;cursor:pointer}
+.map-wrap path.area:hover{stroke:var(--ink);stroke-width:1.2}
+.inset{fill:none;stroke:var(--axis);stroke-width:1}
+.maplegend{display:flex;gap:2px;align-items:flex-end;margin-top:10px;flex-wrap:wrap}
+.maplegend .cls{display:flex;flex-direction:column;gap:3px;font-size:11px;color:var(--muted);min-width:74px}
+.maplegend .cls i{height:12px;display:block;border-radius:2px}
+/* ── table ── */
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{text-align:left;padding:6px 10px;border-bottom:1px solid var(--grid)}
+th{color:var(--ink2);font-weight:650;position:sticky;top:0;background:var(--surface)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tbl-box{max-height:520px;overflow:auto;border:1px solid var(--grid);border-radius:8px}
+.btn{appearance:none;border:1px solid var(--axis);background:var(--surface);color:var(--ink);
+  font:inherit;font-size:13.5px;font-weight:600;padding:6px 14px;border-radius:7px;cursor:pointer}
+.btn:hover{border-color:var(--brand);color:var(--brand)}
+.avail{font-size:12.5px;border-collapse:collapse}
+.avail td,.avail th{border:0;padding:3px 8px}
+.avail .dot{width:9px;height:9px;border-radius:50%;display:inline-block}
+footer{color:var(--muted);font-size:12.5px;margin-top:26px;line-height:1.6}
+a{color:var(--brand)}
+</style>
+</head>
+<body>
+<header>
+  <div class="mast">
+    <h1>Better Care Fund</h1>
+    <div class="rule"></div>
+    <div class="squares" aria-hidden="true">
+      <span style="background:#8E3A80"></span><span style="background:#3E5EA9"></span>
+      <span style="background:#4E8FC7"></span><span style="background:#7FC4D9"></span>
+      <span style="background:#57A883"></span><span style="background:#6ABF4B"></span>
+      <span style="background:#A4CE5E"></span><span style="background:#1C5A78"></span>
+    </div>
+    <p>England planning data at Health &amp; Wellbeing Board level · 2015-16 to 2026-27 · built from NHS England BCF publications</p>
+  </div>
+</header>
+<div class="wrap">
+  <nav role="tablist">
+    <button role="tab" data-tab="overview" aria-selected="true">Overview</button>
+    <button role="tab" data-tab="income" aria-selected="false">Income</button>
+    <button role="tab" data-tab="spend" aria-selected="false">Expenditure</button>
+    <button role="tab" data-tab="map" aria-selected="false">Map</button>
+    <button role="tab" data-tab="hwb" aria-selected="false">HWB explorer</button>
+    <button role="tab" data-tab="data" aria-selected="false">Data &amp; notes</button>
+  </nav>
+  <main>
+    <section id="tab-overview" class="active"></section>
+    <section id="tab-income"></section>
+    <section id="tab-spend"></section>
+    <section id="tab-map"></section>
+    <section id="tab-hwb"></section>
+    <section id="tab-data"></section>
+  </main>
+</div>
+<div id="tip" role="status"></div>
+<script>
+/*__DATA__*/
+(function(){
+"use strict";
+const D = window.BCF;
+const NY = D.years.length, NE = D.entities.length;
+const $ = (sel,el)=> (el||document).querySelector(sel);
+const el = (tag,cls,txt)=>{const n=document.createElement(tag); if(cls)n.className=cls; if(txt!=null)n.textContent=txt; return n;};
+const svgNS="http://www.w3.org/2000/svg";
+const sv = (tag,attrs)=>{const n=document.createElementNS(svgNS,tag); for(const k in attrs)n.setAttribute(k,attrs[k]); return n;};
+
+/* ── palette & series assignment (validated — see DASHBOARD_PLAN.md) ── */
+const C={purple:"#913f83",green:"#52933b",royal:"#3b5eb2",lblue:"#49bbda",
+         sea:"#48a77e",mblue:"#448fcd",lime:"#a8b540",teal:"#026f99",gray:"#97a1a7"};
+/* income display series: Discharge Fund (ICB)+(LA) merge into one stack series */
+const SRC = D.incomeSources;             // 9 raw sources
+const INC_SERIES=[                        // stack order bottom→top (validated adjacency)
+  {name:"NHS minimum contribution", col:C.royal,  idx:[0]},
+  {name:"Disabled Facilities Grant",col:C.lblue,  idx:[1]},
+  {name:"Improved Better Care Fund",col:C.sea,    idx:[2]},
+  {name:"Additional NHS contribution",col:C.mblue,idx:[3]},
+  {name:"Additional LA contribution", col:C.green,idx:[4]},
+  {name:"Winter Pressures Grant",   col:C.lime,   idx:[5]},
+  {name:"Discharge Fund (ICB + LA)",col:C.purple, idx:[6,7]},
+  {name:"Local Authority Better Care Grant",col:C.teal,idx:[8]},
+];
+const AREA_COL={"Social Care":C.royal,"Continuing Care":C.lblue,"Community Health":C.sea,
+  "Acute":C.mblue,"Primary Care":C.green,"Other":C.lime,"Mental Health":C.purple,"Not specified":C.gray};
+const AREA_ORDER=["Social Care","Continuing Care","Community Health","Acute","Primary Care","Other","Mental Health","Not specified"];
+const FUND_COL={"NHS minimum contribution":C.royal,"Disabled Facilities Grant":C.lblue,
+  "Improved Better Care Fund":C.sea,"Additional NHS contribution":C.mblue,
+  "Additional LA contribution":C.green,"Winter Pressures Grant":C.lime,
+  "Discharge Fund (ICB)":C.purple,"Discharge Fund (LA)":C.purple,
+  "Local Authority Better Care Grant":C.teal,"Not specified":C.gray};
+const SEQ=["#afd4ea","#7dbadc","#4c9cc6","#187eab","#056084","#00435e"]; // sequential teal, 6 classes
+
+/* ── formatting (values are £ thousands) ── */
+const fmtK=(v)=>{
+  const a=Math.abs(v);
+  if(a>=1e6) return "£"+(v/1e6).toFixed(2)+"bn";
+  if(a>=1e3) return "£"+(v/1e3).toFixed(1)+"m";
+  return "£"+Math.round(v)+"k";
+};
+const fmtP=(v)=>"£"+Math.round(v).toLocaleString("en-GB");
+const fmtHead=(v,pop)=> pop? fmtP(v*1000/pop):"–";   // £ per person
+const fmtInt=(v)=> v.toLocaleString("en-GB");
+
+/* ── indexes ── */
+const B = D.breakdowns; const BI={}; B.forEach((b,i)=>BI[b]=i);
+const TOT_PLAN = D.expCats.total.indexOf("Total planned expenditure");
+const TOT_ACT  = D.expCats.total.indexOf("Total expenditure");
+
+// entity-level maps
+const incEnt = Array.from({length:NE},()=>({}));   // e -> "y,s,m" -> v
+for(const [e,y,s,m,v] of D.income) incEnt[e][y+","+s+","+m]=v;
+const expEnt = Array.from({length:NE},()=>({}));   // e -> "y,b,c,m" -> v
+for(const [e,y,b,c,m,v] of D.exp) expEnt[e][y+","+b+","+c+","+m]=v;
+
+// which entities hold any data in a given year (drives per-head denominators)
+const entYears=Array.from({length:NE},()=>new Set());
+for(const [e,y] of D.income) entYears[e].add(y);
+for(const [e,y] of D.exp) entYears[e].add(y);
+const yearEnts=Array.from({length:NY},(_,y)=>[...Array(NE).keys()].filter(e=>entYears[e].has(y)));
+const engPop = Array.from({length:NY},(_,y)=> yearEnts[y].reduce((a,e)=>a+(D.pop[e][y]||0),0));
+
+// national aggregates
+const natInc = SRC.map(()=>Array(NY).fill(0));      // plan
+const natIncAct = SRC.map(()=>Array(NY).fill(null));
+for(const [e,y,s,m,v] of D.income){
+  if(m===0) natInc[s][y]+=v; else natIncAct[s][y]=(natIncAct[s][y]||0)+v;
+}
+const natExpTot=Array(NY).fill(0), natExpAct=Array(NY).fill(null);
+for(const [e,y,b,c,m,v] of D.exp){
+  if(b===BI.total){
+    if(m===0&&c===TOT_PLAN) natExpTot[y]+=v;
+    if(m===1&&c===TOT_ACT) natExpAct[y]=(natExpAct[y]||0)+v;
+  }
+}
+const natBy=(bname)=>{ // breakdown -> cat -> per-year plan totals
+  const bi=BI[bname], out={};
+  for(const [e,y,b,c,m,v] of D.exp) if(b===bi&&m===0){
+    const k=D.expCats[bname][c]; (out[k]=out[k]||Array(NY).fill(0))[y]+=v;
+  }
+  return out;
+};
+const natArea=natBy("area_of_spend"), natScheme=natBy("scheme_type"),
+      natFund=natBy("funding_source"), natNhsMin=natBy("nhs_minimum_spend");
+
+/* ── tooltip ── */
+const tip=$("#tip");
+function tipShow(ev,build){ tip.textContent=""; build(tip); tip.style.display="block"; tipMove(ev); }
+function tipMove(ev){
+  const w=tip.offsetWidth,h=tip.offsetHeight;
+  let x=ev.clientX+14,y=ev.clientY+12;
+  if(x+w>innerWidth-8)x=ev.clientX-w-12;
+  if(y+h>innerHeight-8)y=ev.clientY-h-10;
+  tip.style.left=x+"px"; tip.style.top=y+"px";
+}
+function tipHide(){ tip.style.display="none"; }
+function tRow(box,color,label,val){
+  const r=el("div","t-row"); const k=el("span","t-key"); k.style.borderTopColor=color;
+  r.appendChild(k); const v=el("span","t-val",val); r.appendChild(v);
+  r.appendChild(el("span","t-lab",label)); box.appendChild(r);
+}
+
+/* ── chart helpers ── */
+function niceMax(v){
+  if(v<=0)return 1;
+  const p=Math.pow(10,Math.floor(Math.log10(v)));
+  for(const m of [1,1.2,1.5,2,2.5,3,4,5,6,8,10]) if(m*p>=v) return m*p;
+  return 10*p;
+}
+function yAxis(g,x0,x1,ymax,ph,fmt){
+  const n=4;
+  for(let i=0;i<=n;i++){
+    const val=ymax*i/n, y=ph-ph*i/n;
+    if(i>0)g.appendChild(sv("line",{x1:x0,y1:y,x2:x1,y2:y,class:"gl"}));
+    const t=sv("text",{x:x0-8,y:y+4,"text-anchor":"end",class:"tick"});
+    t.textContent=fmt(val); g.appendChild(t);
+  }
+  g.appendChild(sv("line",{x1:x0,y1:ph,x2:x1,y2:ph,class:"ax"}));
+}
+function roundedTop(x,y,w,h,r){
+  r=Math.min(r,w/2,h);
+  return `M${x},${y+h} L${x},${y+r} Q${x},${y} ${x+r},${y} L${x+w-r},${y} Q${x+w},${y} ${x+w},${y+r} L${x+w},${y+h} Z`;
+}
+function roundedRight(x,y,w,h,r){
+  r=Math.min(r,h/2,w);
+  return `M${x},${y} L${x+w-r},${y} Q${x+w},${y} ${x+w},${y+r} L${x+w},${y+h-r} Q${x+w},${y+h} ${x+w-r},${y+h} L${x},${y+h} Z`;
+}
+
+/* stacked / plain column chart across years */
+function columns(box,{series,years,share=false,fmt=fmtK,note,tipTitle}){
+  years=years||D.years.map((_,i)=>i);
+  const W=980,PH=270,PT=14,PL=64,PR=12,PB=26,H=PH+PT+PB;
+  const svg=sv("svg",{viewBox:`0 0 ${W} ${H}`,role:"img"});
+  const g=sv("g",{transform:`translate(0,${PT})`}); svg.appendChild(g);
+  const totals=years.map((y,i)=> series.reduce((a,s)=>a+(s.vals[i]||0),0));
+  const ymax=share?100:niceMax(Math.max(...totals,1));
+  yAxis(g,PL,W-PR,ymax,PH, share?(v=>v+"%"):(v=>v>=1e6?(v/1e6)+"bn":v>=1e3?(v/1e3)+"m":v));
+  const n=years.length, slot=(W-PL-PR)/n, bw=Math.min(26,slot*.55);
+  years.forEach((y,i)=>{
+    const cx=PL+slot*i+slot/2, tot=totals[i];
+    const lbl=sv("text",{x:cx,y:PH+18,"text-anchor":"middle",class:"tick"});
+    lbl.textContent=D.years[y].replace("20",""); g.appendChild(lbl);
+    if(tot<=0) return;
+    let acc=0;
+    const segs=series.filter(s=>(s.vals[i]||0)>0);
+    segs.forEach((s,si)=>{
+      const v=s.vals[i], val=share? v/tot*100 : v;
+      const h=val/ymax*PH;
+      const yTop=PH-(acc+val)/ymax*PH;
+      const isTop=si===segs.length-1;
+      const gap=(si>0)?2:0; // 2px surface gap between stacked fills
+      let node;
+      if(isTop) node=sv("path",{d:roundedTop(cx-bw/2,yTop,bw,Math.max(h-gap,.5),4),fill:s.col});
+      else node=sv("rect",{x:cx-bw/2,y:yTop,width:bw,height:Math.max(h-gap,.5),fill:s.col});
+      node.setAttribute("tabindex","0");
+      const show=(ev)=>tipShow(ev,box=>{
+        box.appendChild(el("div","t-title",(tipTitle||"")+D.years[y]));
+        segs.slice().reverse().forEach(ss=>{
+          const vv=ss.vals[i];
+          tRow(box,ss.col,ss.name, share? (vv/tot*100).toFixed(1)+"%" : fmt(vv));
+        });
+        if(!share) tRow(box,"transparent","Total",fmt(tot));
+      });
+      node.addEventListener("pointermove",e=>{show(e);});
+      node.addEventListener("pointerleave",tipHide);
+      node.addEventListener("focus",e=>{const r=node.getBoundingClientRect();show({clientX:r.left+r.width/2,clientY:r.top});});
+      node.addEventListener("blur",tipHide);
+      g.appendChild(node);
+      acc+=val;
+    });
+  });
+  const wrap=el("div","chart"); wrap.appendChild(svg); box.appendChild(wrap);
+  if(series.length>1){
+    const lg=el("div","legend");
+    series.forEach(s=>{const it=el("div","it");const sw=el("span","sw");sw.style.background=s.col;
+      it.appendChild(sw);it.appendChild(el("span",null,s.name));lg.appendChild(it);});
+    box.appendChild(lg);
+  }
+  if(note)box.appendChild(el("p","note",note));
+}
+
+/* multi-series line chart with crosshair tooltip */
+function lines(box,{series,fmt=fmtK,note,markers,annot}){
+  const W=980,PH=260,PT=16,PL=64,PR=120,PB=26,H=PH+PT+PB;
+  const svg=sv("svg",{viewBox:`0 0 ${W} ${H}`,role:"img"});
+  const g=sv("g",{transform:`translate(0,${PT})`}); svg.appendChild(g);
+  const all=series.flatMap(s=>s.vals.filter(v=>v!=null));
+  const ymax=niceMax(Math.max(...all,1));
+  yAxis(g,PL,W-PR,ymax,PH,v=>v>=1e6?(v/1e6)+"bn":v>=1e3?(v/1e3)+"m":v);
+  const X=(i)=>PL+(W-PL-PR)*(NY<2?0:i/(NY-1));
+  const Y=(v)=>PH-v/ymax*PH;
+  D.years.forEach((yr,i)=>{
+    if(i%1===0){const t=sv("text",{x:X(i),y:PH+18,"text-anchor":"middle",class:"tick"});
+      t.textContent=yr.replace("20","");g.appendChild(t);}
+  });
+  if(annot) annot(g,X,Y,PH);
+  series.forEach(s=>{
+    let dstr="",pen=false;
+    s.vals.forEach((v,i)=>{ if(v==null){pen=false;return;}
+      dstr+=(pen?"L":"M")+X(i).toFixed(1)+","+Y(v).toFixed(1); pen=true;});
+    g.appendChild(sv("path",{d:dstr,fill:"none",stroke:s.col,"stroke-width":2,
+      "stroke-linejoin":"round","stroke-linecap":"round","stroke-dasharray":s.dash||"none"}));
+    // end marker + direct label (selective: endpoint only)
+    let last=-1; s.vals.forEach((v,i)=>{if(v!=null)last=i;});
+    if(last>=0){
+      g.appendChild(sv("circle",{cx:X(last),cy:Y(s.vals[last]),r:4.5,fill:s.col,stroke:"#fff","stroke-width":2}));
+      const t=sv("text",{x:X(last)+9,y:Y(s.vals[last])+4,class:"dlab"});
+      t.textContent=s.short||s.name; g.appendChild(t);
+    }
+    if(markers) s.vals.forEach((v,i)=>{ if(v!=null&&i!==last)
+      g.appendChild(sv("circle",{cx:X(i),cy:Y(v),r:3.5,fill:s.col,stroke:"#fff","stroke-width":2})); });
+  });
+  // crosshair
+  const cross=sv("line",{y1:0,y2:PH,class:"ax",visibility:"hidden"}); g.appendChild(cross);
+  const hit=sv("rect",{x:PL,y:0,width:W-PL-PR,height:PH,fill:"transparent"}); g.appendChild(hit);
+  hit.addEventListener("pointermove",ev=>{
+    const r=svg.getBoundingClientRect(), mx=(ev.clientX-r.left)*W/r.width;
+    const i=Math.max(0,Math.min(NY-1,Math.round((mx-PL)/((W-PL-PR)/(NY-1)))));
+    cross.setAttribute("x1",X(i));cross.setAttribute("x2",X(i));cross.setAttribute("visibility","visible");
+    tipShow(ev,box=>{
+      box.appendChild(el("div","t-title",D.years[i]));
+      let any=false;
+      series.forEach(s=>{ if(s.vals[i]!=null){any=true;tRow(box,s.col,s.name,fmt(s.vals[i]));} });
+      if(!any)box.appendChild(el("div","t-note","No data collected this year"));
+    });
+  });
+  hit.addEventListener("pointerleave",()=>{cross.setAttribute("visibility","hidden");tipHide();});
+  const wrap=el("div","chart");wrap.appendChild(svg);box.appendChild(wrap);
+  if(series.length>1){
+    const lg=el("div","legend");
+    series.forEach(s=>{const it=el("div","it");const sw=el("span","ln");sw.style.borderTopColor=s.col;
+      it.appendChild(sw);it.appendChild(el("span",null,s.name));lg.appendChild(it);});
+    box.appendChild(lg);
+  }
+  if(note)box.appendChild(el("p","note",note));
+}
+
+/* horizontal bars (single series -> slot-1 hue unless colors given) */
+function hbars(box,{items,fmt=fmtK,note}){
+  const W=980,rowH=30,PL=310,PR=90,PT=4;
+  const H=PT+items.length*rowH+8;
+  const svg=sv("svg",{viewBox:`0 0 ${W} ${H}`,role:"img"});
+  const max=niceMax(Math.max(...items.map(i=>i.value),1));
+  items.forEach((it,i)=>{
+    const y=PT+i*rowH, bh=Math.min(22,rowH-8);
+    const t=sv("text",{x:PL-10,y:y+bh/2+4,"text-anchor":"end",class:"dlab"});
+    t.textContent=it.label.length>44?it.label.slice(0,42)+"…":it.label; svg.appendChild(t);
+    const w=Math.max((W-PL-PR)*it.value/max,1);
+    const p=sv("path",{d:roundedRight(PL,y,w,bh,4),fill:it.col||C.royal,tabindex:"0"});
+    const show=(ev)=>tipShow(ev,box=>{box.appendChild(el("div","t-title",it.label));
+      tRow(box,it.col||C.royal,it.sub||"Planned spend",fmt(it.value));});
+    p.addEventListener("pointermove",show);p.addEventListener("pointerleave",tipHide);
+    p.addEventListener("focus",e=>{const r=p.getBoundingClientRect();show({clientX:r.right,clientY:r.top});});
+    p.addEventListener("blur",tipHide);
+    svg.appendChild(p);
+    const v=sv("text",{x:PL+w+8,y:y+bh/2+4,class:"dlab","font-weight":"600"});
+    v.textContent=fmt(it.value); svg.appendChild(v);
+  });
+  const wrap=el("div","chart");wrap.appendChild(svg);box.appendChild(wrap);
+  if(note)box.appendChild(el("p","note",note));
+}
+
+function card(parent,title,sub){
+  const c=el("div","card"); c.appendChild(el("h3",null,title));
+  if(sub)c.appendChild(el("div","sub",sub)); parent.appendChild(c); return c;
+}
+function tile(parent,lab,val,note){
+  const t=el("div","tile"); t.appendChild(el("div","lab",lab));
+  t.appendChild(el("div","val",val)); if(note)t.appendChild(el("div","note",note));
+  parent.appendChild(t); return t;
+}
+function seg(opts,cur,onpick){
+  const s=el("div","seg");
+  opts.forEach(o=>{const b=el("button",null,o.label);b.setAttribute("aria-pressed",String(o.value===cur));
+    b.addEventListener("click",()=>{[...s.children].forEach(x=>x.setAttribute("aria-pressed","false"));
+      b.setAttribute("aria-pressed","true");onpick(o.value);});
+    s.appendChild(b);});
+  return s;
+}
+function yearSelect(years,cur,onpick){
+  const s=el("select"); years.forEach(y=>{const o=el("option",null,D.years[y]);o.value=y;s.appendChild(o);});
+  s.value=cur; s.addEventListener("change",()=>onpick(+s.value)); return s;
+}
+
+/* ══ OVERVIEW ══ */
+(function(){
+  const root=$("#tab-overview");
+  const yLast=NY-1;
+  const incTot=SRC.reduce((a,_,s)=>a+natInc[s][yLast],0);
+  const tiles=el("div","tiles");
+  tile(tiles,"Planned income "+D.years[yLast],fmtK(incTot));
+  tile(tiles,"Planned expenditure "+D.years[yLast],fmtK(natExpTot[yLast]));
+  tile(tiles,"England per head",fmtHead(incTot,engPop[yLast]),"planned income ÷ mid-"+D.popVintage[D.years[yLast]]+" population");
+  tile(tiles,"Health & Wellbeing Boards",String(yearEnts[yLast].length),"reporting in "+D.years[yLast]);
+  root.appendChild(tiles);
+
+  const c1=card(root,"Total planned expenditure by year","Breakdown ‘total’ — the only series covering all 12 years. No plans were collected for 2020-21 (COVID-19); its figure comes from the 2025-26 publication's historic series.");
+  lines(c1,{series:[
+      {name:"Planned expenditure",short:"Planned",col:C.teal,vals:natExpTot.map(v=>v||null),},
+      {name:"Actual expenditure (year-end)",short:"Actual",col:C.purple,dash:"5 4",
+       vals:natExpAct.map(v=>v)}],
+    markers:true,
+    note:"Actuals were only collected 2020-21 to 2022-23; the 2020-21 actuals appear incomplete in the source. Values in £; hover for details."});
+
+  const c2=card(root,"Planned income by funding source","National totals; each source keeps the same colour on every chart.");
+  columns(c2,{series:INC_SERIES.map(s=>({name:s.name,col:s.col,
+      vals:D.years.map((_,y)=> s.idx.reduce((a,si)=>a+natInc[si][y],0))})),
+    tipTitle:"Income · ",
+    note:"2016-17 covers only the NHS minimum contribution (no other components were published at HWB level). From 2020-21 the Winter Pressures Grant is folded inside the iBCF figure. From 2025-26 the Local Authority Better Care Grant consolidates iBCF and the LA discharge fund."});
+})();
+
+/* ══ INCOME ══ */
+(function(){
+  const root=$("#tab-income");
+  let share=false, year=NY-1, perHead=false;
+  const f=el("div","filters");
+  f.appendChild(el("label",null,"Composition:")).appendChild(seg(
+    [{label:"£",value:false},{label:"% share",value:true}],false,v=>{share=v;draw();}));
+  root.appendChild(f);
+  const c1=card(root,"Income by funding source, 2016-17 to 2026-27","");
+  const c2=card(root,"Regional comparison","Planned income by NHS England region.");
+  const f2=el("div","filters");
+  const lab=el("label",null,"Year:"); lab.appendChild(yearSelect([...Array(NY).keys()].slice(1),year,v=>{year=v;draw2();}));
+  f2.appendChild(lab);
+  f2.appendChild(el("label",null,"Values:")).appendChild(seg(
+    [{label:"£ total",value:false},{label:"£ per head",value:true}],false,v=>{perHead=v;draw2();}));
+  c2.insertBefore(f2,c2.children[1]);
+  const c2body=el("div"); c2.appendChild(c2body);
+  const c3=card(root,"Which sources exist in which years","A gap here is a policy change, not a fall in funding — check before reading trends.");
+  const draw=()=>{
+    while(c1.children.length>1)c1.removeChild(c1.lastChild);
+    columns(c1,{share,series:INC_SERIES.map(s=>({name:s.name,col:s.col,
+      vals:D.years.map((_,y)=> s.idx.reduce((a,si)=>a+natInc[si][y],0))})),
+      tipTitle:"Income · "});
+  };
+  const draw2=()=>{
+    c2body.textContent="";
+    const items=D.regions.map(r=>{
+      const es=yearEnts[year].filter(e=>D.entities[e].r===r);
+      let v=0; es.forEach(e=>{SRC.forEach((_,s)=>{v+=incEnt[e][year+","+s+",0"]||0;});});
+      const pop=es.reduce((a,e)=>a+(D.pop[e][year]||0),0);
+      return {label:r,value:perHead? (pop? v*1000/pop:0):v,raw:v,pop,
+        sub:perHead?"Planned income per head":"Planned income",
+        col:C.royal};
+    }).sort((a,b)=>b.value-a.value);
+    hbars(c2body,{items,fmt:perHead?fmtP:fmtK,
+      note:perHead?"Mid-"+D.popVintage[D.years[year]]+" resident population denominator.":null});
+  };
+  // availability matrix
+  const tb=el("table","avail"); const hr=el("tr"); hr.appendChild(el("th",null,""));
+  D.years.forEach(y=>hr.appendChild(el("th",null,y.slice(2).replace("-","/"))));
+  tb.appendChild(hr);
+  INC_SERIES.forEach(s=>{
+    const tr=el("tr"); tr.appendChild(el("td",null,s.name));
+    D.years.forEach((_,y)=>{
+      const has=s.idx.some(si=>natInc[si][y]>0);
+      const td=el("td"); if(has){const d=el("span","dot");d.style.background=s.col;td.appendChild(d);}
+      tr.appendChild(td);
+    });
+    tb.appendChild(tr);
+  });
+  c3.appendChild(tb);
+  draw(); draw2();
+})();
+
+/* ══ EXPENDITURE ══ */
+(function(){
+  const root=$("#tab-spend");
+  root.appendChild(Object.assign(el("div","warn"),{textContent:
+    "The breakdowns below are alternative slices of the same planned spend — never add two breakdowns together. Within each year they each sum to the same total (±0.1%)."}));
+
+  const c0=card(root,"Total planned expenditure by year","All 12 years; plan vs year-end actual where actuals were collected.");
+  lines(c0,{series:[
+    {name:"Planned expenditure",short:"Planned",col:C.teal,vals:natExpTot.map(v=>v||null)},
+    {name:"Actual (year-end)",short:"Actual",col:C.purple,dash:"5 4",vals:natExpAct.map(v=>v)}],
+    markers:true});
+
+  const c1=card(root,"By area of spend","2018-19 to 2025-26 (the 2026-27 publication has no area-of-spend breakdown). Where a scheme's area was not stated it appears as ‘Not specified’.");
+  columns(c1,{series:AREA_ORDER.filter(a=>natArea[a]).map(a=>({name:a,col:AREA_COL[a],
+    vals:natArea[a]})),tipTitle:"Spend · "});
+
+  const c2=card(root,"By scheme type","Top 12 scheme/activity types for the selected year. Taxonomies change between collections — 2025-26 and 2026-27 use the newer ‘activity type’ list, so comparisons with earlier years are indicative.");
+  const schemeYears=[...Array(NY).keys()].filter(y=>Object.values(natScheme).some(vals=>vals[y]>0));
+  let sy=schemeYears[schemeYears.length-1];
+  const f2=el("div","filters"); const lb=el("label",null,"Year:");
+  lb.appendChild(yearSelect(schemeYears,sy,v=>{sy=v;drawScheme();})); f2.appendChild(lb);
+  c2.insertBefore(f2,c2.children[1]);
+  const c2body=el("div"); c2.appendChild(c2body);
+  const drawScheme=()=>{
+    c2body.textContent="";
+    const rows=Object.entries(natScheme).map(([k,vals])=>({label:k,value:vals[sy]||0}))
+      .filter(r=>r.value>0).sort((a,b)=>b.value-a.value);
+    const top=rows.slice(0,12);
+    const rest=rows.slice(12).reduce((a,r)=>a+r.value,0);
+    if(rest>0)top.push({label:"All other scheme types",value:rest});
+    hbars(c2body,{items:top.map(r=>({...r,col:C.royal,sub:"Planned spend "+D.years[sy]}))});
+  };
+  drawScheme();
+
+  const c3=card(root,"By funding source","Where each pound of planned spend comes from (2019-20 onwards). Colours match the Income tab.");
+  const fundOrder=["NHS minimum contribution","Disabled Facilities Grant","Improved Better Care Fund",
+    "Additional NHS contribution","Additional LA contribution","Winter Pressures Grant",
+    "Discharge Fund (ICB)","Discharge Fund (LA)","Local Authority Better Care Grant","Not specified"];
+  columns(c3,{series:fundOrder.filter(k=>natFund[k]).map(k=>({name:k,col:FUND_COL[k]||C.gray,
+    vals:natFund[k]})),tipTitle:"Spend · "});
+
+  const c4=card(root,"NHS minimum contribution — national conditions","Mandated vs planned spend on adult social care and NHS-commissioned out-of-hospital care, from the NHS minimum contribution.");
+  const pick={"Adult social care spend from NHS minimum (planned)":["Social care (planned)",C.royal],
+    "Adult social care spend from NHS minimum (mandated)":["Social care (mandated)",C.lblue],
+    "NHS commissioned out-of-hospital spend from NHS minimum (planned)":["Out-of-hospital (planned)",C.sea],
+    "NHS commissioned out-of-hospital spend from NHS minimum (mandated)":["Out-of-hospital (mandated)",C.lime]};
+  lines(c4,{series:Object.entries(pick).filter(([k])=>natNhsMin[k]).map(([k,[nm,col]])=>({
+    name:nm,short:nm.split(" (")[0],col,dash:nm.includes("mandated")?"5 4":"none",
+    vals:natNhsMin[k].map(v=>v||null)})),markers:true,
+    note:"‘Social care spend from NHS minimum (planned)’ used a slightly different definition before 2019-20 and is not shown."});
+})();
+
+/* ══ MAP ══ */
+const gotoHwb={fn:null};
+(function(){
+  const root=$("#tab-map");
+  let metric="incTot", year=NY-1, perHead=false;
+  const METRICS={incTot:"Planned income (all sources)",expTot:"Planned expenditure (total)"};
+  INC_SERIES.forEach((s,i)=>METRICS["src"+i]=s.name);
+  const f=el("div","filters");
+  const msel=el("select");
+  Object.entries(METRICS).forEach(([k,v])=>{const o=el("option",null,v);o.value=k;msel.appendChild(o);});
+  msel.addEventListener("change",()=>{metric=msel.value;draw();});
+  const ml=el("label",null,"Metric:"); ml.appendChild(msel); f.appendChild(ml);
+  const yl=el("label",null,"Year:");
+  const slider=el("input"); slider.type="range"; slider.min=0; slider.max=NY-1; slider.value=year;
+  const ylab=el("span",null,D.years[year]); ylab.style.minWidth="66px";
+  slider.addEventListener("input",()=>{year=+slider.value;ylab.textContent=D.years[year];draw();});
+  yl.appendChild(slider); yl.appendChild(ylab); f.appendChild(yl);
+  f.appendChild(el("label",null,"Values:")).appendChild(seg(
+    [{label:"£ total",value:false},{label:"£ per head",value:true}],false,v=>{perHead=v;draw();}));
+  root.appendChild(f);
+  const c=card(root,"Map","Hover an area for details; click to open it in the HWB explorer.");
+  const mapBox=el("div","map-wrap"); c.appendChild(mapBox);
+  const legendBox=el("div","maplegend"); c.appendChild(legendBox);
+  const noteBox=el("p","note"); c.appendChild(noteBox);
+
+  // geometry prep
+  const feats=D.geo.features;
+  const byCode={}; D.entities.forEach((e,i)=>byCode[e.c]=i);
+  const bridgeTo={};  // polygon code -> legacy entity code
+  for(const [legacy,succs] of Object.entries(D.bridge)) succs.forEach(s=>bridgeTo[s]=bridgeTo[s]||legacy);
+  const ringPath=(flat)=>{let d="";for(let i=0;i<flat.length;i+=2)d+=(i?"L":"M")+flat[i]+","+flat[i+1];return d+"Z";};
+  const pathOf={}; feats.forEach(ft=>pathOf[ft.c]=ft.r.map(ringPath).join(""));
+  // london inset bbox
+  const lon=feats.filter(ft=>ft.c.startsWith("E09"));
+  let lx0=1e9,ly0=1e9,lx1=-1e9,ly1=-1e9;
+  lon.forEach(ft=>ft.r.forEach(fl=>{for(let i=0;i<fl.length;i+=2){
+    lx0=Math.min(lx0,fl[i]);lx1=Math.max(lx1,fl[i]);ly0=Math.min(ly0,fl[i+1]);ly1=Math.max(ly1,fl[i+1]);}}));
+
+  function valueOf(entIdx,y){
+    if(metric==="incTot"){let v=0;SRC.forEach((_,s)=>v+=incEnt[entIdx][y+","+s+",0"]||0);return v||null;}
+    if(metric==="expTot"){return expEnt[entIdx][y+","+BI.total+","+TOT_PLAN+",0"]||null;}
+    const s=INC_SERIES[+metric.slice(3)];
+    let v=0;s.idx.forEach(si=>v+=incEnt[entIdx][y+","+si+",0"]||0);
+    return v||null;
+  }
+  function draw(){
+    mapBox.textContent=""; legendBox.textContent="";
+    // resolve each polygon to (entity, value, bridged?)
+    const polyVals={};
+    feats.forEach(ft=>{
+      let e=byCode[ft.c], bridged=false, src=e;
+      let v=(e!=null)?valueOf(e,year):null;
+      if(v==null && bridgeTo[ft.c]!=null){
+        const le=byCode[bridgeTo[ft.c]];
+        if(le!=null){const lv=valueOf(le,year); if(lv!=null){v=lv;src=le;bridged=true;}}
+      }
+      polyVals[ft.c]={v,src,bridged};
+    });
+    // per-head conversion (uses the data-holding entity's footprint population)
+    const dispVals={};
+    for(const [code,pv] of Object.entries(polyVals)){
+      if(pv.v==null){dispVals[code]=null;continue;}
+      dispVals[code]=perHead? (D.pop[pv.src][year]? pv.v*1000/D.pop[pv.src][year] : null) : pv.v;
+    }
+    // quantile classes over entity-level (not polygon-level) values to avoid double-weighting bridges
+    const entVals=new Set();
+    Object.values(polyVals).forEach(pv=>{if(pv.v!=null)entVals.add(pv.src);});
+    const vals=[...entVals].map(e=>perHead?(D.pop[e][year]? (valueOf(e,year)*1000/D.pop[e][year]):null):valueOf(e,year))
+      .filter(v=>v!=null).sort((a,b)=>a-b);
+    const nc=vals.length>=6?6:Math.max(1,vals.length);
+    const breaks=[...Array(nc-1)].map((_,i)=>vals[Math.floor(vals.length*(i+1)/nc)]);
+    const cls=(v)=>{let i=0;while(i<breaks.length&&v>=breaks[i])i++;return i;};
+    // svg
+    const W=D.geo.w,H=D.geo.h;
+    const svg=sv("svg",{viewBox:`0 0 ${W+320} ${H}`,role:"img"});
+    const ranks=vals.slice().sort((a,b)=>b-a);
+    feats.forEach(ft=>{
+      const v=dispVals[ft.c], pv=polyVals[ft.c];
+      const p=sv("path",{d:pathOf[ft.c],class:"area",fill:v==null?"var(--nodata)":SEQ[cls(v)]});
+      const eIdx=pv.src!=null?pv.src:byCode[ft.c];
+      const ent=eIdx!=null?D.entities[eIdx]:null;
+      const polyEnt=byCode[ft.c]!=null?D.entities[byCode[ft.c]]:null;
+      const show=(ev)=>tipShow(ev,box=>{
+        box.appendChild(el("div","t-title",(polyEnt||ent||{n:ft.c}).n));
+        if(v==null){box.appendChild(el("div","t-note","No data for this year/metric"));return;}
+        tRow(box,SEQ[cls(v)],METRICS[metric],perHead?fmtP(v)+" per head":fmtK(pv.v));
+        if(perHead)box.appendChild(el("div","t-note","Total "+fmtK(pv.v)+" ÷ "+fmtInt(D.pop[pv.src][year])+" people (mid-"+D.popVintage[D.years[year]]+")"));
+        else if(D.pop[pv.src][year])box.appendChild(el("div","t-note",fmtP(pv.v*1000/D.pop[pv.src][year])+" per head"));
+        const rk=ranks.indexOf(v)+1;
+        if(rk>0)box.appendChild(el("div","t-note","Rank "+rk+" of "+vals.length));
+        if(pv.bridged)box.appendChild(el("div","t-note","Pre-reorganisation figure for the combined "+ent.n+" area"));
+        if(ent&&ent.lgr&&!pv.bridged)box.appendChild(el("div","t-note",ent.lgr));
+      });
+      p.addEventListener("pointermove",show);
+      p.addEventListener("pointerleave",tipHide);
+      p.addEventListener("click",()=>{if(eIdx!=null){tipHide();gotoHwb.fn(eIdx);}});
+      svg.appendChild(p);
+    });
+    // London inset (top right)
+    const IW=300, sc=IW/(lx1-lx0), IH=(ly1-ly0)*sc, ix=W+14, iy=14;
+    svg.appendChild(sv("rect",{x:ix-6,y:iy-6,width:IW+12,height:IH+12,rx:6,class:"inset"}));
+    const it=sv("text",{x:ix,y:iy+IH+24,class:"tick"}); it.textContent="London (enlarged)"; svg.appendChild(it);
+    lon.forEach(ft=>{
+      const v=dispVals[ft.c],pv=polyVals[ft.c];
+      let d="";
+      ft.r.forEach(fl=>{for(let i=0;i<fl.length;i+=2)
+        d+=(i?"L":"M")+(ix+(fl[i]-lx0)*sc).toFixed(1)+","+(iy+(fl[i+1]-ly0)*sc).toFixed(1); d+="Z";});
+      const p=sv("path",{d,class:"area",fill:v==null?"var(--nodata)":SEQ[cls(v)]});
+      const eIdx=pv.src!=null?pv.src:byCode[ft.c];
+      p.addEventListener("pointermove",(ev)=>tipShow(ev,box=>{
+        box.appendChild(el("div","t-title",D.entities[byCode[ft.c]].n));
+        if(v==null){box.appendChild(el("div","t-note","No data"));return;}
+        tRow(box,SEQ[cls(v)],METRICS[metric],perHead?fmtP(v)+" per head":fmtK(pv.v));
+      }));
+      p.addEventListener("pointerleave",tipHide);
+      p.addEventListener("click",()=>{if(eIdx!=null){tipHide();gotoHwb.fn(eIdx);}});
+      svg.appendChild(p);
+    });
+    mapBox.appendChild(svg);
+    // legend
+    for(let i=0;i<nc;i++){
+      const lo=i===0?vals[0]:breaks[i-1], hi=i===nc-1?vals[vals.length-1]:breaks[i];
+      const box=el("div","cls"); const sw=el("i"); sw.style.background=SEQ[i]; box.appendChild(sw);
+      const f=(x)=>perHead?fmtP(x):fmtK(x);
+      box.appendChild(el("span",null,f(lo)+" – "+f(hi))); legendBox.appendChild(box);
+    }
+    const nd=el("div","cls"); const sw=el("i"); sw.style.background="var(--nodata)";
+    nd.appendChild(sw); nd.appendChild(el("span",null,"No data")); legendBox.appendChild(nd);
+    noteBox.textContent = "Quantile classes (equal counts of HWBs per colour). "+
+      (year<=YIDX("2022-23")?"Where a Health & Wellbeing Board has since been reorganised, its successor areas show the original footprint's figure. ":"")+
+      (D.years[year]==="2026-27"?"Per-head figures for 2026-27 use the mid-2025 population (latest available). ":"")+
+      "Isles of Scilly reports no separate BCF plan.";
+  }
+  function YIDX(y){return D.years.indexOf(y);}
+  draw();
+})();
+
+/* ══ HWB EXPLORER ══ */
+(function(){
+  const root=$("#tab-hwb");
+  let cur=0, perHead=false;
+  // pick a sensible default: Barnsley if present
+  const bi=D.entities.findIndex(e=>e.n==="Barnsley"); if(bi>=0)cur=bi;
+  const f=el("div","filters");
+  const sel=el("select");
+  D.regions.forEach(r=>{
+    const og=el("optgroup"); og.label=r;
+    D.entities.forEach((e,i)=>{if(e.r===r){const o=el("option",null,e.n);o.value=i;og.appendChild(o);}});
+    sel.appendChild(og);
+  });
+  sel.value=cur;
+  sel.addEventListener("change",()=>{cur=+sel.value;draw();});
+  const lb=el("label",null,"Health & Wellbeing Board:"); lb.appendChild(sel); f.appendChild(lb);
+  f.appendChild(el("label",null,"Values:")).appendChild(seg(
+    [{label:"£ total",value:false},{label:"£ per head",value:true}],false,v=>{perHead=v;draw();}));
+  root.appendChild(f);
+  const body=el("div"); root.appendChild(body);
+  gotoHwb.fn=(i)=>{cur=i;sel.value=i;switchTab("hwb");draw();};
+
+  function draw(){
+    body.textContent="";
+    const e=D.entities[cur];
+    const ph=(v,y)=> perHead? (D.pop[cur][y]? v*1000/D.pop[cur][y] : null) : v;
+    const phFmt= perHead? fmtP : fmtK;
+    if(e.lgr) body.appendChild(Object.assign(el("div","warn"),{textContent:e.lgr}));
+    const yrs=[...entYears[cur]].sort((a,b)=>a-b);
+    const yLast=yrs[yrs.length-1];
+    const incT=(y)=>{let v=0;SRC.forEach((_,s)=>v+=incEnt[cur][y+","+s+",0"]||0);return v;};
+    const tiles=el("div","tiles");
+    tile(tiles,"Region",e.r);
+    tile(tiles,"Planned income "+D.years[yLast],fmtK(incT(yLast)));
+    const expLast=expEnt[cur][yLast+","+BI.total+","+TOT_PLAN+",0"];
+    tile(tiles,"Planned expenditure "+D.years[yLast],expLast?fmtK(expLast):"–");
+    tile(tiles,"Per head "+D.years[yLast],fmtHead(incT(yLast),D.pop[cur][yLast]),
+      "population "+(D.pop[cur][yLast]?fmtInt(D.pop[cur][yLast]):"n/a")+" (mid-"+D.popVintage[D.years[yLast]]+")");
+    // rank within region by per-head income
+    const peers=yearEnts[yLast].filter(i=>D.entities[i].r===e.r);
+    const mine=D.pop[cur][yLast]?incT(yLast)*1000/D.pop[cur][yLast]:null;
+    if(mine!=null){
+      const ranked=peers.map(i=>{let v=0;SRC.forEach((_,s)=>v+=incEnt[i][yLast+","+s+",0"]||0);
+        return D.pop[i][yLast]? v*1000/D.pop[i][yLast]:null;}).filter(v=>v!=null).sort((a,b)=>b-a);
+      tile(tiles,"Region rank (per head)",(ranked.indexOf(mine)+1)+" of "+ranked.length,"planned income per head, "+D.years[yLast]);
+    }
+    body.appendChild(tiles);
+
+    const c1=card(body,"Income by funding source","");
+    columns(c1,{series:INC_SERIES.map(s=>({name:s.name,col:s.col,
+      vals:D.years.map((_,y)=>{let v=0;s.idx.forEach(si=>v+=incEnt[cur][y+","+si+",0"]||0);return ph(v,y)||0;})})),
+      fmt:phFmt,tipTitle:e.n+" · "});
+
+    const c2=card(body,"Total planned expenditure","Plan vs year-end actual where collected (2020-21 to 2022-23).");
+    lines(c2,{fmt:phFmt,markers:true,series:[
+      {name:"Planned",short:"Planned",col:C.teal,
+       vals:D.years.map((_,y)=>{const v=expEnt[cur][y+","+BI.total+","+TOT_PLAN+",0"];return v?ph(v,y):null;})},
+      {name:"Actual",short:"Actual",col:C.purple,dash:"5 4",
+       vals:D.years.map((_,y)=>{const v=expEnt[cur][y+","+BI.total+","+TOT_ACT+",1"];return v?ph(v,y):null;})}]});
+
+    const c3=card(body,"Area of spend, "+D.years[yLast],"");
+    const items=AREA_ORDER.map(a=>{
+      const ci=D.expCats.area_of_spend.indexOf(a);
+      const v=ci>=0?expEnt[cur][yLast+","+BI.area_of_spend+","+ci+",0"]:null;
+      return v?{label:a,value:v,col:AREA_COL[a],sub:"Planned spend"}:null;
+    }).filter(Boolean).sort((a,b)=>b.value-a.value);
+    if(items.length)hbars(c3,{items});
+    else c3.appendChild(el("p","note","No area-of-spend breakdown for this year."));
+
+    const c4=card(body,"Population","ONS mid-year estimates matched to each financial year"+(e.lgr?" — footprint follows the note above.":"."));
+    lines(c4,{fmt:(v)=>fmtInt(Math.round(v)),markers:true,series:[
+      {name:"Population",short:"Population",col:C.mblue,
+       vals:D.years.map((_,y)=> entYears[cur].has(y)? D.pop[cur][y]:null)}]});
+  }
+  draw();
+})();
+
+/* ══ DATA & NOTES ══ */
+(function(){
+  const root=$("#tab-data");
+  let ds="income", yr="all", rg="all", q="";
+  const f=el("div","filters");
+  const dsel=el("select");
+  [["income","Income"],["exp","Expenditure"]].forEach(([v,l])=>{const o=el("option",null,l);o.value=v;dsel.appendChild(o);});
+  dsel.addEventListener("change",()=>{ds=dsel.value;draw();});
+  const l1=el("label",null,"Dataset:"); l1.appendChild(dsel); f.appendChild(l1);
+  const ysel=el("select"); const oa=el("option",null,"All years"); oa.value="all"; ysel.appendChild(oa);
+  D.years.forEach((y,i)=>{const o=el("option",null,y);o.value=i;ysel.appendChild(o);});
+  ysel.addEventListener("change",()=>{yr=ysel.value;draw();});
+  const l2=el("label",null,"Year:"); l2.appendChild(ysel); f.appendChild(l2);
+  const rsel=el("select"); const ra=el("option",null,"All regions"); ra.value="all"; rsel.appendChild(ra);
+  D.regions.forEach(r=>{const o=el("option",null,r);o.value=r;rsel.appendChild(o);});
+  rsel.addEventListener("change",()=>{rg=rsel.value;draw();});
+  const l3=el("label",null,"Region:"); l3.appendChild(rsel); f.appendChild(l3);
+  const search=el("input"); search.type="search"; search.placeholder="Search HWB…";
+  search.addEventListener("input",()=>{q=search.value.toLowerCase();draw();});
+  const l4=el("label",null,"HWB:"); l4.appendChild(search); f.appendChild(l4);
+  const btn=el("button","btn","Download CSV (filtered)"); f.appendChild(btn);
+  root.appendChild(f);
+  const c=card(root,"Records","");
+  const info=el("p","note"); c.appendChild(info);
+  const boxT=el("div","tbl-box"); c.appendChild(boxT);
+
+  function rows(){
+    const out=[];
+    const match=(e,y)=>{
+      const ent=D.entities[e];
+      if(yr!=="all"&&y!==+yr)return false;
+      if(rg!=="all"&&ent.r!==rg)return false;
+      if(q&&!ent.n.toLowerCase().includes(q))return false;
+      return true;
+    };
+    if(ds==="income"){
+      for(const [e,y,s,m,v] of D.income) if(match(e,y))
+        out.push([D.years[y],D.entities[e].n,D.entities[e].r,SRC[s],m?"actual":"plan",v]);
+    }else{
+      for(const [e,y,b,ci,m,v] of D.exp) if(match(e,y))
+        out.push([D.years[y],D.entities[e].n,D.entities[e].r,D.breakdowns[b],D.expCats[D.breakdowns[b]][ci],m?"actual":"plan",v]);
+    }
+    return out;
+  }
+  const HEADS={income:["Year","HWB","Region","Funding source","Measure","£000"],
+               exp:["Year","HWB","Region","Breakdown","Category","Measure","£000"]};
+  function draw(){
+    boxT.textContent="";
+    const rs=rows();
+    info.textContent=fmtInt(rs.length)+" rows"+(rs.length>1500?" — showing first 1,500 (refine filters or download the CSV)":"")+". Values in £ thousands.";
+    const t=el("table"); const trh=el("tr");
+    HEADS[ds].forEach((h,i)=>{const th=el("th",null,h);if(h==="£000")th.className="num";trh.appendChild(th);});
+    t.appendChild(trh);
+    rs.slice(0,1500).forEach(r=>{
+      const tr=el("tr");
+      r.forEach((cell,i)=>{
+        const td=el("td",null,typeof cell==="number"?fmtInt(cell):cell);
+        if(typeof cell==="number")td.className="num";
+        tr.appendChild(td);
+      });
+      t.appendChild(tr);
+    });
+    boxT.appendChild(t);
+  }
+  btn.addEventListener("click",()=>{
+    const rs=rows();
+    const esc=(s)=>{s=String(s);return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s;};
+    const csv=[HEADS[ds].join(",")].concat(rs.map(r=>r.map(esc).join(","))).join("\n");
+    const a=document.createElement("a");
+    a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));
+    a.download="bcf_"+ds+"_filtered.csv"; a.click(); URL.revokeObjectURL(a.href);
+  });
+  draw();
+
+  // caveats & sources
+  const cv=card(root,"Caveats & method","");
+  const notes=[
+    "One source per year: each year's figures come from that year's own NHS England publication; later publications fill only the gaps (2015-16, 2016-17, 2020-21) and year-end actuals.",
+    "2016-17 income covers the NHS (CCG) minimum contribution only — no other components were published at HWB level, so 2016-17 understates total income.",
+    "No plans were collected for 2020-21 (COVID-19); its expenditure total comes from the 2025-26 publication's historic series, and the 2020-21 actuals appear incomplete in the source.",
+    "Expenditure breakdowns (area of spend, scheme type, funding source) are alternative slices of the same spend; within each year they sum to the same total (±0.1%). Never add two breakdowns.",
+    "Scheme-type taxonomies evolve between collections; 2025-26 and 2026-27 use the newer activity-type list. The 2026-27 publication has no area-of-spend breakdown.",
+    "Winter Pressures Grant is a separate income line in 2019-20 only; from 2020-21 it is included inside the iBCF figure. From 2025-26 the Local Authority Better Care Grant consolidates iBCF and the LA discharge fund.",
+    "Local government reorganisation: Northamptonshire ran to 2020-21 (successors North & West Northamptonshire), Cumbria to 2022-23 (Cumberland, Westmorland & Furness), and the combined Bournemouth & Poole board to 2016-17. Dorset rows up to 2018-19 relate to the former county footprint including Christchurch. Buckinghamshire, North Yorkshire and Somerset changed ONS codes without changing footprint and are shown as single areas throughout.",
+    "Population: ONS mid-year estimates (mid-2025 release, published 29 July 2026, which also revised mid-2022 to mid-2024), matched as financial year Y → mid-Y; 2026-27 reuses mid-2025. Pre-2019 footprints for Bournemouth & Poole and Dorset use the archived 2001-2018 detailed time series (original, pre-rebasing estimates). Legacy Cumbria and Northamptonshire use the sum of their successor areas.",
+    "Per-head figures divide by the resident population of the board's footprint in that year — they are not need-weighted.",
+    "Map boundaries: ONS Counties & Unitary Authorities (December 2024), ultra-generalised, © Crown copyright; simplified further for this dashboard. Colours: quantile classes of a single-hue ramp; chart palette derived from BCF brand colours and validated for colour-vision deficiency.",
+    "Values are as published (cash terms, not adjusted for inflation)."
+  ];
+  const ul=el("ul"); ul.style.paddingLeft="20px";
+  notes.forEach(n=>{const li=el("li",null,n);li.style.marginBottom="6px";ul.appendChild(li);});
+  cv.appendChild(ul);
+  const foot=el("footer");
+  foot.appendChild(el("div",null,"Sources: NHS England Better Care Fund planning data publications (2017-19 to 2026-27); ONS mid-year population estimates; ONS Open Geography Portal. Built from bcf_income_hwb.csv and bcf_expenditure_hwb.csv — see README.md in the project for full lineage."));
+  root.appendChild(foot);
+})();
+
+/* ── tabs ── */
+function switchTab(name){
+  document.querySelectorAll("nav [role=tab]").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.tab===name)));
+  document.querySelectorAll("main section").forEach(s=>s.classList.toggle("active",s.id==="tab-"+name));
+  tipHide();
+}
+document.querySelectorAll("nav [role=tab]").forEach(b=>b.addEventListener("click",()=>switchTab(b.dataset.tab)));
+})();
+</script>
+</body>
+</html>

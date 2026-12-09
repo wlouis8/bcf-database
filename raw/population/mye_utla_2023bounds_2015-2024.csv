@@ -1,0 +1,2181 @@
+"GEOGRAPHY_CODE","GEOGRAPHY_NAME","DATE","OBS_VALUE"
+"E06000001","Hartlepool","2015",92125
+"E06000002","Middlesbrough","2015",139602
+"E06000003","Redcar and Cleveland","2015",135370
+"E06000004","Stockton-on-Tees","2015",195790
+"E06000005","Darlington","2015",105988
+"E06000047","County Durham","2015",513924
+"E06000057","Northumberland","2015",314188
+"E08000021","Newcastle upon Tyne","2015",287955
+"E08000022","North Tyneside","2015",202953
+"E08000023","South Tyneside","2015",147230
+"E08000024","Sunderland","2015",275408
+"E08000037","Gateshead","2015",201271
+"E06000006","Halton","2015",126464
+"E06000007","Warrington","2015",209575
+"E06000008","Blackburn with Darwen","2015",150490
+"E06000009","Blackpool","2015",141788
+"E06000049","Cheshire East","2015",378511
+"E06000050","Cheshire West and Chester","2015",339181
+"E06000063","Cumberland","2015",274195
+"E06000064","Westmorland and Furness","2015",224523
+"E08000001","Bolton","2015",284972
+"E08000002","Bury","2015",189254
+"E08000003","Manchester","2015",523321
+"E08000004","Oldham","2015",232693
+"E08000005","Rochdale","2015",214560
+"E08000006","Salford","2015",246942
+"E08000007","Stockport","2015",288210
+"E08000008","Tameside","2015",223642
+"E08000009","Trafford","2015",232504
+"E08000010","Wigan","2015",320864
+"E08000011","Knowsley","2015",147300
+"E08000012","Liverpool","2015",469953
+"E08000013","St. Helens","2015",178296
+"E08000014","Sefton","2015",275546
+"E08000015","Wirral","2015",320714
+"E10000017","Lancashire","2015",1189153
+"E06000010","Kingston upon Hull, City of","2015",262711
+"E06000011","East Riding of Yorkshire","2015",334735
+"E06000012","North East Lincolnshire","2015",159140
+"E06000013","North Lincolnshire","2015",169212
+"E06000014","York","2015",203212
+"E06000065","North Yorkshire","2015",603711
+"E08000016","Barnsley","2015",238242
+"E08000017","Doncaster","2015",304311
+"E08000018","Rotherham","2015",262063
+"E08000019","Sheffield","2015",555074
+"E08000032","Bradford","2015",534919
+"E08000033","Calderdale","2015",207027
+"E08000034","Kirklees","2015",431110
+"E08000035","Leeds","2015",777987
+"E08000036","Wakefield","2015",333908
+"E06000015","Derby","2015",257406
+"E06000016","Leicester","2015",349853
+"E06000017","Rutland","2015",38438
+"E06000018","Nottingham","2015",313265
+"E06000061","North Northamptonshire","2015",335250
+"E06000062","West Northamptonshire","2015",397939
+"E10000007","Derbyshire","2015",777373
+"E10000018","Leicestershire","2015",671115
+"E10000019","Lincolnshire","2015",738351
+"E10000024","Nottinghamshire","2015",802650
+"E06000019","Herefordshire, County of","2015",185778
+"E06000020","Telford and Wrekin","2015",172898
+"E06000021","Stoke-on-Trent","2015",254095
+"E06000051","Shropshire","2015",310751
+"E08000025","Birmingham","2015",1114932
+"E08000026","Coventry","2015",331112
+"E08000027","Dudley","2015",316393
+"E08000028","Sandwell","2015",325911
+"E08000029","Solihull","2015",211697
+"E08000030","Walsall","2015",275490
+"E08000031","Wolverhampton","2015",256127
+"E10000028","Staffordshire","2015",857167
+"E10000031","Warwickshire","2015",561471
+"E10000034","Worcestershire","2015",582465
+"E06000031","Peterborough","2015",200246
+"E06000032","Luton","2015",217612
+"E06000033","Southend-on-Sea","2015",179203
+"E06000034","Thurrock","2015",166622
+"E06000055","Bedford","2015",170149
+"E06000056","Central Bedfordshire","2015",270962
+"E10000003","Cambridgeshire","2015",651011
+"E10000012","Essex","2015",1447710
+"E10000015","Hertfordshire","2015",1167308
+"E10000020","Norfolk","2015",882938
+"E10000029","Suffolk","2015",744501
+"E09000001","City of London","2015",7668
+"E09000002","Barking and Dagenham","2015",206450
+"E09000003","Barnet","2015",377826
+"E09000004","Bexley","2015",241427
+"E09000005","Brent","2015",335605
+"E09000006","Bromley","2015",325653
+"E09000007","Camden","2015",221032
+"E09000008","Croydon","2015",381277
+"E09000009","Ealing","2015",359144
+"E09000010","Enfield","2015",330868
+"E09000011","Greenwich","2015",274230
+"E09000012","Hackney","2015",261929
+"E09000013","Hammersmith and Fulham","2015",187246
+"E09000014","Haringey","2015",272938
+"E09000015","Harrow","2015",255308
+"E09000016","Havering","2015",250449
+"E09000017","Hillingdon","2015",294011
+"E09000018","Hounslow","2015",275097
+"E09000019","Islington","2015",218255
+"E09000020","Kensington and Chelsea","2015",156149
+"E09000021","Kingston upon Thames","2015",167594
+"E09000022","Lambeth","2015",322881
+"E09000023","Lewisham","2015",295364
+"E09000024","Merton","2015",213791
+"E09000025","Newham","2015",330322
+"E09000026","Redbridge","2015",301022
+"E09000027","Richmond upon Thames","2015",194966
+"E09000028","Southwark","2015",304048
+"E09000029","Sutton","2015",201208
+"E09000030","Tower Hamlets","2015",282674
+"E09000031","Waltham Forest","2015",274579
+"E09000032","Wandsworth","2015",322658
+"E09000033","Westminster","2015",215876
+"E06000035","Medway","2015",276037
+"E06000036","Bracknell Forest","2015",119078
+"E06000037","West Berkshire","2015",158895
+"E06000038","Reading","2015",169220
+"E06000039","Slough","2015",150104
+"E06000040","Windsor and Maidenhead","2015",150043
+"E06000041","Wokingham","2015",161773
+"E06000042","Milton Keynes","2015",269783
+"E06000043","Brighton and Hove","2015",277351
+"E06000044","Portsmouth","2015",207873
+"E06000045","Southampton","2015",244666
+"E06000046","Isle of Wight","2015",139316
+"E06000060","Buckinghamshire","2015",529999
+"E10000011","East Sussex","2015",540620
+"E10000014","Hampshire","2015",1358341
+"E10000016","Kent","2015",1517016
+"E10000025","Oxfordshire","2015",682571
+"E10000030","Surrey","2015",1174418
+"E10000032","West Sussex","2015",842534
+"E06000022","Bath and North East Somerset","2015",182561
+"E06000023","Bristol, City of","2015",451790
+"E06000024","North Somerset","2015",210553
+"E06000025","South Gloucestershire","2015",272189
+"E06000026","Plymouth","2015",263088
+"E06000027","Torbay","2015",135052
+"E06000030","Swindon","2015",221805
+"E06000052","Cornwall","2015",547334
+"E06000053","Isles of Scilly","2015",2238
+"E06000054","Wiltshire","2015",488377
+"E06000058","Bournemouth, Christchurch and Poole","2015",392499
+"E06000059","Dorset","2015",370728
+"E06000066","Somerset","2015",548792
+"E10000008","Devon","2015",766810
+"E10000013","Gloucestershire","2015",617671
+"W06000001","Isle of Anglesey","2015",69415
+"W06000002","Gwynedd","2015",119632
+"W06000003","Conwy","2015",115380
+"W06000004","Denbighshire","2015",94691
+"W06000005","Flintshire","2015",153688
+"W06000006","Wrexham","2015",135565
+"W06000008","Ceredigion","2015",73724
+"W06000009","Pembrokeshire","2015",121721
+"W06000010","Carmarthenshire","2015",184404
+"W06000011","Swansea","2015",239354
+"W06000012","Neath Port Talbot","2015",139704
+"W06000013","Bridgend","2015",142177
+"W06000014","Vale of Glamorgan","2015",126261
+"W06000015","Cardiff","2015",351600
+"W06000016","Rhondda Cynon Taf","2015",235233
+"W06000018","Caerphilly","2015",178269
+"W06000019","Blaenau Gwent","2015",68395
+"W06000020","Torfaen","2015",90844
+"W06000021","Monmouthshire","2015",91867
+"W06000022","Newport","2015",148948
+"W06000023","Powys","2015",132945
+"W06000024","Merthyr Tydfil","2015",58922
+"S12000005","Clackmannanshire","2015",51560
+"S12000006","Dumfries and Galloway","2015",148820
+"S12000008","East Ayrshire","2015",121620
+"S12000010","East Lothian","2015",104110
+"S12000011","East Renfrewshire","2015",93090
+"S12000013","Na h-Eileanan Siar","2015",26930
+"S12000014","Falkirk","2015",157880
+"S12000017","Highland","2015",234060
+"S12000018","Inverclyde","2015",80340
+"S12000019","Midlothian","2015",88180
+"S12000020","Moray","2015",94800
+"S12000021","North Ayrshire","2015",136220
+"S12000023","Orkney Islands","2015",21520
+"S12000026","Scottish Borders","2015",114890
+"S12000027","Shetland Islands","2015",23370
+"S12000028","South Ayrshire","2015",112260
+"S12000029","South Lanarkshire","2015",318110
+"S12000030","Stirling","2015",90890
+"S12000033","Aberdeen City","2015",226680
+"S12000034","Aberdeenshire","2015",263250
+"S12000035","Argyll and Bute","2015",87850
+"S12000036","City of Edinburgh","2015",490280
+"S12000038","Renfrewshire","2015",175900
+"S12000039","West Dunbartonshire","2015",89930
+"S12000040","West Lothian","2015",177060
+"S12000041","Angus","2015",116870
+"S12000042","Dundee City","2015",147320
+"S12000045","East Dunbartonshire","2015",107350
+"S12000047","Fife","2015",367020
+"S12000048","Perth and Kinross","2015",148490
+"S12000049","Glasgow City","2015",595200
+"S12000050","North Lanarkshire","2015",338750
+"N09000001","Antrim and Newtownabbey","2015",141364
+"N09000002","Armagh City, Banbridge and Craigavon","2015",208339
+"N09000003","Belfast","2015",340194
+"N09000004","Causeway Coast and Glens","2015",142052
+"N09000005","Derry City and Strabane","2015",149589
+"N09000006","Fermanagh and Omagh","2015",115057
+"N09000007","Lisburn and Castlereagh","2015",140938
+"N09000008","Mid and East Antrim","2015",137085
+"N09000009","Mid Ulster","2015",144404
+"N09000010","Newry, Mourne and Down","2015",176559
+"N09000011","Ards and North Down","2015",159362
+"E06000001","Hartlepool","2016",92260
+"E06000002","Middlesbrough","2016",140649
+"E06000003","Redcar and Cleveland","2016",135344
+"E06000004","Stockton-on-Tees","2016",196412
+"E06000005","Darlington","2016",106258
+"E06000047","County Durham","2016",514431
+"E06000057","Northumberland","2016",314327
+"E08000021","Newcastle upon Tyne","2016",290316
+"E08000022","North Tyneside","2016",203743
+"E08000023","South Tyneside","2016",147664
+"E08000024","Sunderland","2016",275490
+"E08000037","Gateshead","2016",201359
+"E06000006","Halton","2016",126851
+"E06000007","Warrington","2016",210873
+"E06000008","Blackburn with Darwen","2016",151497
+"E06000009","Blackpool","2016",141996
+"E06000049","Cheshire East","2016",381414
+"E06000050","Cheshire West and Chester","2016",342424
+"E06000063","Cumberland","2016",274192
+"E06000064","Westmorland and Furness","2016",224754
+"E08000001","Bolton","2016",287253
+"E08000002","Bury","2016",190470
+"E08000003","Manchester","2016",533446
+"E08000004","Oldham","2016",235021
+"E08000005","Rochdale","2016",216251
+"E08000006","Salford","2016",251562
+"E08000007","Stockport","2016",289879
+"E08000008","Tameside","2016",225480
+"E08000009","Trafford","2016",233710
+"E08000010","Wigan","2016",321494
+"E08000011","Knowsley","2016",147928
+"E08000012","Liverpool","2016",475486
+"E08000013","St. Helens","2016",179229
+"E08000014","Sefton","2016",276707
+"E08000015","Wirral","2016",320914
+"E10000017","Lancashire","2016",1195310
+"E06000010","Kingston upon Hull, City of","2016",265338
+"E06000011","East Riding of Yorkshire","2016",336323
+"E06000012","North East Lincolnshire","2016",158877
+"E06000013","North Lincolnshire","2016",170174
+"E06000014","York","2016",202892
+"E06000065","North Yorkshire","2016",605770
+"E08000016","Barnsley","2016",240061
+"E08000017","Doncaster","2016",306137
+"E08000018","Rotherham","2016",263273
+"E08000019","Sheffield","2016",556599
+"E08000032","Bradford","2016",538178
+"E08000033","Calderdale","2016",207744
+"E08000034","Kirklees","2016",432588
+"E08000035","Leeds","2016",786739
+"E08000036","Wakefield","2016",337365
+"E06000015","Derby","2016",259883
+"E06000016","Leicester","2016",356789
+"E06000017","Rutland","2016",39044
+"E06000018","Nottingham","2016",317625
+"E06000061","North Northamptonshire","2016",341647
+"E06000062","West Northamptonshire","2016",405019
+"E10000007","Derbyshire","2016",779957
+"E10000018","Leicestershire","2016",678088
+"E10000019","Lincolnshire","2016",746141
+"E10000024","Nottinghamshire","2016",807422
+"E06000019","Herefordshire, County of","2016",186225
+"E06000020","Telford and Wrekin","2016",175352
+"E06000021","Stoke-on-Trent","2016",256168
+"E06000051","Shropshire","2016",312836
+"E08000025","Birmingham","2016",1131271
+"E08000026","Coventry","2016",337064
+"E08000027","Dudley","2016",317669
+"E08000028","Sandwell","2016",330051
+"E08000029","Solihull","2016",213061
+"E08000030","Walsall","2016",278429
+"E08000031","Wolverhampton","2016",258305
+"E10000028","Staffordshire","2016",861230
+"E10000031","Warwickshire","2016",566625
+"E10000034","Worcestershire","2016",587962
+"E06000031","Peterborough","2016",205091
+"E06000032","Luton","2016",220952
+"E06000033","Southend-on-Sea","2016",180465
+"E06000034","Thurrock","2016",168977
+"E06000055","Bedford","2016",173703
+"E06000056","Central Bedfordshire","2016",274909
+"E10000003","Cambridgeshire","2016",657286
+"E10000012","Essex","2016",1460525
+"E10000015","Hertfordshire","2016",1180234
+"E10000020","Norfolk","2016",891150
+"E10000029","Suffolk","2016",747783
+"E09000001","City of London","2016",7737
+"E09000002","Barking and Dagenham","2016",211047
+"E09000003","Barnet","2016",382925
+"E09000004","Bexley","2016",244006
+"E09000005","Brent","2016",339524
+"E09000006","Bromley","2016",327701
+"E09000007","Camden","2016",221024
+"E09000008","Croydon","2016",384382
+"E09000009","Ealing","2016",362163
+"E09000010","Enfield","2016",333295
+"E09000011","Greenwich","2016",278768
+"E09000012","Hackney","2016",264892
+"E09000013","Hammersmith and Fulham","2016",187472
+"E09000014","Haringey","2016",276262
+"E09000015","Harrow","2016",257317
+"E09000016","Havering","2016",254487
+"E09000017","Hillingdon","2016",297451
+"E09000018","Hounslow","2016",278601
+"E09000019","Islington","2016",220620
+"E09000020","Kensington and Chelsea","2016",152708
+"E09000021","Kingston upon Thames","2016",168617
+"E09000022","Lambeth","2016",326613
+"E09000023","Lewisham","2016",298809
+"E09000024","Merton","2016",215514
+"E09000025","Newham","2016",335337
+"E09000026","Redbridge","2016",304369
+"E09000027","Richmond upon Thames","2016",196293
+"E09000028","Southwark","2016",306720
+"E09000029","Sutton","2016",203299
+"E09000030","Tower Hamlets","2016",289011
+"E09000031","Waltham Forest","2016",277081
+"E09000032","Wandsworth","2016",326413
+"E09000033","Westminster","2016",213193
+"E06000035","Medway","2016",277504
+"E06000036","Bracknell Forest","2016",119553
+"E06000037","West Berkshire","2016",160551
+"E06000038","Reading","2016",171750
+"E06000039","Slough","2016",152565
+"E06000040","Windsor and Maidenhead","2016",152085
+"E06000041","Wokingham","2016",163797
+"E06000042","Milton Keynes","2016",274231
+"E06000043","Brighton and Hove","2016",279796
+"E06000044","Portsmouth","2016",209951
+"E06000045","Southampton","2016",248662
+"E06000046","Isle of Wight","2016",139650
+"E06000060","Buckinghamshire","2016",535519
+"E10000011","East Sussex","2016",543389
+"E10000014","Hampshire","2016",1368397
+"E10000016","Kent","2016",1531022
+"E10000025","Oxfordshire","2016",690541
+"E10000030","Surrey","2016",1182180
+"E10000032","West Sussex","2016",851868
+"E06000022","Bath and North East Somerset","2016",185507
+"E06000023","Bristol, City of","2016",459588
+"E06000024","North Somerset","2016",212660
+"E06000025","South Gloucestershire","2016",275808
+"E06000026","Plymouth","2016",264440
+"E06000027","Torbay","2016",136172
+"E06000030","Swindon","2016",224498
+"E06000052","Cornwall","2016",551203
+"E06000053","Isles of Scilly","2016",2236
+"E06000054","Wiltshire","2016",492706
+"E06000058","Bournemouth, Christchurch and Poole","2016",397066
+"E06000059","Dorset","2016",372416
+"E06000066","Somerset","2016",554806
+"E10000008","Devon","2016",773800
+"E10000013","Gloucestershire","2016",624076
+"W06000001","Isle of Anglesey","2016",68826
+"W06000002","Gwynedd","2016",118958
+"W06000003","Conwy","2016",115391
+"W06000004","Denbighshire","2016",94723
+"W06000005","Flintshire","2016",154166
+"W06000006","Wrexham","2016",135354
+"W06000008","Ceredigion","2016",72900
+"W06000009","Pembrokeshire","2016",121438
+"W06000010","Carmarthenshire","2016",184985
+"W06000011","Swansea","2016",239300
+"W06000012","Neath Port Talbot","2016",141000
+"W06000013","Bridgend","2016",142887
+"W06000014","Vale of Glamorgan","2016",127082
+"W06000015","Cardiff","2016",352982
+"W06000016","Rhondda Cynon Taf","2016",235567
+"W06000018","Caerphilly","2016",178013
+"W06000019","Blaenau Gwent","2016",68135
+"W06000020","Torfaen","2016",90730
+"W06000021","Monmouthshire","2016",92024
+"W06000022","Newport","2016",150926
+"W06000023","Powys","2016",132531
+"W06000024","Merthyr Tydfil","2016",59247
+"S12000005","Clackmannanshire","2016",51540
+"S12000006","Dumfries and Galloway","2016",148390
+"S12000008","East Ayrshire","2016",121580
+"S12000010","East Lothian","2016",105170
+"S12000011","East Renfrewshire","2016",93880
+"S12000013","Na h-Eileanan Siar","2016",26700
+"S12000014","Falkirk","2016",158660
+"S12000017","Highland","2016",234570
+"S12000018","Inverclyde","2016",80110
+"S12000019","Midlothian","2016",89470
+"S12000020","Moray","2016",95110
+"S12000021","North Ayrshire","2016",135950
+"S12000023","Orkney Islands","2016",21640
+"S12000026","Scottish Borders","2016",115460
+"S12000027","Shetland Islands","2016",23240
+"S12000028","South Ayrshire","2016",112200
+"S12000029","South Lanarkshire","2016",319050
+"S12000030","Stirling","2016",91600
+"S12000033","Aberdeen City","2016",225340
+"S12000034","Aberdeenshire","2016",263460
+"S12000035","Argyll and Bute","2016",88230
+"S12000036","City of Edinburgh","2016",496200
+"S12000038","Renfrewshire","2016",177400
+"S12000039","West Dunbartonshire","2016",90260
+"S12000040","West Lothian","2016",178330
+"S12000041","Angus","2016",116450
+"S12000042","Dundee City","2016",147220
+"S12000045","East Dunbartonshire","2016",107830
+"S12000047","Fife","2016",368830
+"S12000048","Perth and Kinross","2016",149170
+"S12000049","Glasgow City","2016",600820
+"S12000050","North Lanarkshire","2016",339740
+"N09000001","Antrim and Newtownabbey","2016",142138
+"N09000002","Armagh City, Banbridge and Craigavon","2016",210924
+"N09000003","Belfast","2016",341111
+"N09000004","Causeway Coast and Glens","2016",142158
+"N09000005","Derry City and Strabane","2016",150259
+"N09000006","Fermanagh and Omagh","2016",115456
+"N09000007","Lisburn and Castlereagh","2016",142088
+"N09000008","Mid and East Antrim","2016",137718
+"N09000009","Mid Ulster","2016",145874
+"N09000010","Newry, Mourne and Down","2016",178017
+"N09000011","Ards and North Down","2016",160299
+"E06000001","Hartlepool","2017",92306
+"E06000002","Middlesbrough","2017",141213
+"E06000003","Redcar and Cleveland","2017",135584
+"E06000004","Stockton-on-Tees","2017",197046
+"E06000005","Darlington","2017",106541
+"E06000047","County Durham","2017",515911
+"E06000057","Northumberland","2017",315663
+"E08000021","Newcastle upon Tyne","2017",291759
+"E08000022","North Tyneside","2017",204492
+"E08000023","South Tyneside","2017",147796
+"E08000024","Sunderland","2017",274816
+"E08000037","Gateshead","2017",200660
+"E06000006","Halton","2017",127038
+"E06000007","Warrington","2017",212137
+"E06000008","Blackburn with Darwen","2017",152312
+"E06000009","Blackpool","2017",142121
+"E06000049","Cheshire East","2017",384221
+"E06000050","Cheshire West and Chester","2017",346040
+"E06000063","Cumberland","2017",273458
+"E06000064","Westmorland and Furness","2017",225235
+"E08000001","Bolton","2017",289684
+"E08000002","Bury","2017",191896
+"E08000003","Manchester","2017",536961
+"E08000004","Oldham","2017",237161
+"E08000005","Rochdale","2017",218492
+"E08000006","Salford","2017",255090
+"E08000007","Stockport","2017",290905
+"E08000008","Tameside","2017",226692
+"E08000009","Trafford","2017",234917
+"E08000010","Wigan","2017",322485
+"E08000011","Knowsley","2017",148567
+"E08000012","Liverpool","2017",479801
+"E08000013","St. Helens","2017",180150
+"E08000014","Sefton","2017",276962
+"E08000015","Wirral","2017",321020
+"E10000017","Lancashire","2017",1202420
+"E06000010","Kingston upon Hull, City of","2017",267566
+"E06000011","East Riding of Yorkshire","2017",336697
+"E06000012","North East Lincolnshire","2017",158699
+"E06000013","North Lincolnshire","2017",170616
+"E06000014","York","2017",203546
+"E06000065","North Yorkshire","2017",607291
+"E08000016","Barnsley","2017",241287
+"E08000017","Doncaster","2017",307058
+"E08000018","Rotherham","2017",264167
+"E08000019","Sheffield","2017",555675
+"E08000032","Bradford","2017",540447
+"E08000033","Calderdale","2017",207459
+"E08000034","Kirklees","2017",433393
+"E08000035","Leeds","2017",793134
+"E08000036","Wakefield","2017",340749
+"E06000015","Derby","2017",261104
+"E06000016","Leicester","2017",361895
+"E06000017","Rutland","2017",39831
+"E06000018","Nottingham","2017",320378
+"E06000061","North Northamptonshire","2017",347704
+"E06000062","West Northamptonshire","2017",411732
+"E10000007","Derbyshire","2017",782882
+"E10000018","Leicestershire","2017",687456
+"E10000019","Lincolnshire","2017",753031
+"E10000024","Nottinghamshire","2017",812333
+"E06000019","Herefordshire, County of","2017",186687
+"E06000020","Telford and Wrekin","2017",177528
+"E06000021","Stoke-on-Trent","2017",258235
+"E06000051","Shropshire","2017",315232
+"E08000025","Birmingham","2017",1139893
+"E08000026","Coventry","2017",340034
+"E08000027","Dudley","2017",319539
+"E08000028","Sandwell","2017",333826
+"E08000029","Solihull","2017",214330
+"E08000030","Walsall","2017",281229
+"E08000031","Wolverhampton","2017",260648
+"E10000028","Staffordshire","2017",863528
+"E10000031","Warwickshire","2017",572303
+"E10000034","Worcestershire","2017",592040
+"E06000031","Peterborough","2017",208237
+"E06000032","Luton","2017",220752
+"E06000033","Southend-on-Sea","2017",181405
+"E06000034","Thurrock","2017",170966
+"E06000055","Bedford","2017",175537
+"E06000056","Central Bedfordshire","2017",277655
+"E10000003","Cambridgeshire","2017",661465
+"E10000012","Essex","2017",1469674
+"E10000015","Hertfordshire","2017",1185014
+"E10000020","Norfolk","2017",898548
+"E10000029","Suffolk","2017",753590
+"E09000001","City of London","2017",7877
+"E09000002","Barking and Dagenham","2017",214017
+"E09000003","Barnet","2017",384117
+"E09000004","Bexley","2017",244494
+"E09000005","Brent","2017",342439
+"E09000006","Bromley","2017",329134
+"E09000007","Camden","2017",218833
+"E09000008","Croydon","2017",385567
+"E09000009","Ealing","2017",362670
+"E09000010","Enfield","2017",333077
+"E09000011","Greenwich","2017",282376
+"E09000012","Hackney","2017",264834
+"E09000013","Hammersmith and Fulham","2017",187720
+"E09000014","Haringey","2017",274463
+"E09000015","Harrow","2017",257881
+"E09000016","Havering","2017",257429
+"E09000017","Hillingdon","2017",299469
+"E09000018","Hounslow","2017",281117
+"E09000019","Islington","2017",221535
+"E09000020","Kensington and Chelsea","2017",149651
+"E09000021","Kingston upon Thames","2017",168781
+"E09000022","Lambeth","2017",327227
+"E09000023","Lewisham","2017",300924
+"E09000024","Merton","2017",215431
+"E09000025","Newham","2017",338333
+"E09000026","Redbridge","2017",305937
+"E09000027","Richmond upon Thames","2017",196849
+"E09000028","Southwark","2017",307640
+"E09000029","Sutton","2017",204824
+"E09000030","Tower Hamlets","2017",293526
+"E09000031","Waltham Forest","2017",278105
+"E09000032","Wandsworth","2017",329493
+"E09000033","Westminster","2017",210459
+"E06000035","Medway","2017",278652
+"E06000036","Bracknell Forest","2017",120164
+"E06000037","West Berkshire","2017",160729
+"E06000038","Reading","2017",173047
+"E06000039","Slough","2017",154573
+"E06000040","Windsor and Maidenhead","2017",152648
+"E06000041","Wokingham","2017",165664
+"E06000042","Milton Keynes","2017",276588
+"E06000043","Brighton and Hove","2017",279500
+"E06000044","Portsmouth","2017",210965
+"E06000045","Southampton","2017",250492
+"E06000046","Isle of Wight","2017",141277
+"E06000060","Buckinghamshire","2017",538762
+"E10000011","East Sussex","2017",544697
+"E10000014","Hampshire","2017",1373783
+"E10000016","Kent","2017",1542707
+"E10000025","Oxfordshire","2017",696188
+"E10000030","Surrey","2017",1185103
+"E10000032","West Sussex","2017",859537
+"E06000022","Bath and North East Somerset","2017",186894
+"E06000023","Bristol, City of","2017",463113
+"E06000024","North Somerset","2017",213701
+"E06000025","South Gloucestershire","2017",278379
+"E06000026","Plymouth","2017",265294
+"E06000027","Torbay","2017",137329
+"E06000030","Swindon","2017",227680
+"E06000052","Cornwall","2017",556921
+"E06000053","Isles of Scilly","2017",2170
+"E06000054","Wiltshire","2017",497177
+"E06000058","Bournemouth, Christchurch and Poole","2017",399374
+"E06000059","Dorset","2017",374675
+"E06000066","Somerset","2017",558895
+"E10000008","Devon","2017",783352
+"E10000013","Gloucestershire","2017",629712
+"W06000001","Isle of Anglesey","2017",68617
+"W06000002","Gwynedd","2017",118881
+"W06000003","Conwy","2017",114855
+"W06000004","Denbighshire","2017",94597
+"W06000005","Flintshire","2017",154587
+"W06000006","Wrexham","2017",135619
+"W06000008","Ceredigion","2017",72220
+"W06000009","Pembrokeshire","2017",121382
+"W06000010","Carmarthenshire","2017",184984
+"W06000011","Swansea","2017",239266
+"W06000012","Neath Port Talbot","2017",141022
+"W06000013","Bridgend","2017",143355
+"W06000014","Vale of Glamorgan","2017",128377
+"W06000015","Cardiff","2017",354348
+"W06000016","Rhondda Cynon Taf","2017",236357
+"W06000018","Caerphilly","2017",177610
+"W06000019","Blaenau Gwent","2017",67829
+"W06000020","Torfaen","2017",90638
+"W06000021","Monmouthshire","2017",91791
+"W06000022","Newport","2017",153234
+"W06000023","Powys","2017",132460
+"W06000024","Merthyr Tydfil","2017",59337
+"S12000005","Clackmannanshire","2017",51630
+"S12000006","Dumfries and Galloway","2017",147810
+"S12000008","East Ayrshire","2017",121150
+"S12000010","East Lothian","2017",106080
+"S12000011","East Renfrewshire","2017",94810
+"S12000013","Na h-Eileanan Siar","2017",26690
+"S12000014","Falkirk","2017",159240
+"S12000017","Highland","2017",234800
+"S12000018","Inverclyde","2017",79820
+"S12000019","Midlothian","2017",91000
+"S12000020","Moray","2017",94660
+"S12000021","North Ayrshire","2017",135810
+"S12000023","Orkney Islands","2017",21730
+"S12000026","Scottish Borders","2017",115970
+"S12000027","Shetland Islands","2017",23110
+"S12000028","South Ayrshire","2017",112400
+"S12000029","South Lanarkshire","2017",320480
+"S12000030","Stirling","2017",91780
+"S12000033","Aberdeen City","2017",223890
+"S12000034","Aberdeenshire","2017",262920
+"S12000035","Argyll and Bute","2017",88090
+"S12000036","City of Edinburgh","2017",500770
+"S12000038","Renfrewshire","2017",178530
+"S12000039","West Dunbartonshire","2017",90120
+"S12000040","West Lothian","2017",179080
+"S12000041","Angus","2017",116090
+"S12000042","Dundee City","2017",147810
+"S12000045","East Dunbartonshire","2017",108460
+"S12000047","Fife","2017",369400
+"S12000048","Perth and Kinross","2017",149540
+"S12000049","Glasgow City","2017",604220
+"S12000050","North Lanarkshire","2017",340310
+"N09000001","Antrim and Newtownabbey","2017",142996
+"N09000002","Armagh City, Banbridge and Craigavon","2017",212635
+"N09000003","Belfast","2017",341915
+"N09000004","Causeway Coast and Glens","2017",142296
+"N09000005","Derry City and Strabane","2017",150589
+"N09000006","Fermanagh and Omagh","2017",115859
+"N09000007","Lisburn and Castlereagh","2017",143737
+"N09000008","Mid and East Antrim","2017",138019
+"N09000009","Mid Ulster","2017",147002
+"N09000010","Newry, Mourne and Down","2017",179199
+"N09000011","Ards and North Down","2017",160931
+"E06000001","Hartlepool","2018",92288
+"E06000002","Middlesbrough","2018",141057
+"E06000003","Redcar and Cleveland","2018",136276
+"E06000004","Stockton-on-Tees","2018",197509
+"E06000005","Darlington","2018",106411
+"E06000047","County Durham","2018",516648
+"E06000057","Northumberland","2018",316153
+"E08000021","Newcastle upon Tyne","2018",294955
+"E08000022","North Tyneside","2018",205766
+"E08000023","South Tyneside","2018",148076
+"E08000024","Sunderland","2018",274339
+"E08000037","Gateshead","2018",199915
+"E06000006","Halton","2018",127873
+"E06000007","Warrington","2018",212008
+"E06000008","Blackburn with Darwen","2018",152787
+"E06000009","Blackpool","2018",141880
+"E06000049","Cheshire East","2018",386891
+"E06000050","Cheshire West and Chester","2018",350076
+"E06000063","Cumberland","2018",273256
+"E06000064","Westmorland and Furness","2018",225685
+"E08000001","Bolton","2018",291594
+"E08000002","Bury","2018",192900
+"E08000003","Manchester","2018",540675
+"E08000004","Oldham","2018",239923
+"E08000005","Rochdale","2018",219969
+"E08000006","Salford","2018",259224
+"E08000007","Stockport","2018",291631
+"E08000008","Tameside","2018",228435
+"E08000009","Trafford","2018",235623
+"E08000010","Wigan","2018",323904
+"E08000011","Knowsley","2018",150042
+"E08000012","Liverpool","2018",483598
+"E08000013","St. Helens","2018",180937
+"E08000014","Sefton","2018",277890
+"E08000015","Wirral","2018",320643
+"E10000017","Lancashire","2018",1208672
+"E06000010","Kingston upon Hull, City of","2018",268223
+"E06000011","East Riding of Yorkshire","2018",337192
+"E06000012","North East Lincolnshire","2018",158460
+"E06000013","North Lincolnshire","2018",170384
+"E06000014","York","2018",203906
+"E06000065","North Yorkshire","2018",607735
+"E08000016","Barnsley","2018",242360
+"E08000017","Doncaster","2018",308237
+"E08000018","Rotherham","2018",265154
+"E08000019","Sheffield","2018",556771
+"E08000032","Bradford","2018",542542
+"E08000033","Calderdale","2018",207215
+"E08000034","Kirklees","2018",433571
+"E08000035","Leeds","2018",797696
+"E08000036","Wakefield","2018",344437
+"E06000015","Derby","2018",262395
+"E06000016","Leicester","2018",367094
+"E06000017","Rutland","2018",40053
+"E06000018","Nottingham","2018",322323
+"E06000061","North Northamptonshire","2018",351998
+"E06000062","West Northamptonshire","2018",417242
+"E10000007","Derbyshire","2018",784926
+"E10000018","Leicestershire","2018",695090
+"E10000019","Lincolnshire","2018",757281
+"E10000024","Nottinghamshire","2018",816749
+"E06000019","Herefordshire, County of","2018",186511
+"E06000020","Telford and Wrekin","2018",179548
+"E06000021","Stoke-on-Trent","2018",258843
+"E06000051","Shropshire","2018",317112
+"E08000025","Birmingham","2018",1146050
+"E08000026","Coventry","2018",342811
+"E08000027","Dudley","2018",320989
+"E08000028","Sandwell","2018",336977
+"E08000029","Solihull","2018",214901
+"E08000030","Walsall","2018",282921
+"E08000031","Wolverhampton","2018",262474
+"E10000028","Staffordshire","2018",866810
+"E10000031","Warwickshire","2018",578389
+"E10000034","Worcestershire","2018",594992
+"E06000031","Peterborough","2018",211037
+"E06000032","Luton","2018",221532
+"E06000033","Southend-on-Sea","2018",181877
+"E06000034","Thurrock","2018",173113
+"E06000055","Bedford","2018",178288
+"E06000056","Central Bedfordshire","2018",280414
+"E10000003","Cambridgeshire","2018",665676
+"E10000012","Essex","2018",1478385
+"E10000015","Hertfordshire","2018",1188182
+"E10000020","Norfolk","2018",903527
+"E10000029","Suffolk","2018",755345
+"E09000001","City of London","2018",8165
+"E09000002","Barking and Dagenham","2018",216298
+"E09000003","Barnet","2018",387574
+"E09000004","Bexley","2018",245244
+"E09000005","Brent","2018",345558
+"E09000006","Bromley","2018",330367
+"E09000007","Camden","2018",217915
+"E09000008","Croydon","2018",386999
+"E09000009","Ealing","2018",364208
+"E09000010","Enfield","2018",334000
+"E09000011","Greenwich","2018",285773
+"E09000012","Hackney","2018",266210
+"E09000013","Hammersmith and Fulham","2018",189037
+"E09000014","Haringey","2018",274240
+"E09000015","Harrow","2018",259861
+"E09000016","Havering","2018",259229
+"E09000017","Hillingdon","2018",302263
+"E09000018","Hounslow","2018",285430
+"E09000019","Islington","2018",221453
+"E09000020","Kensington and Chelsea","2018",148471
+"E09000021","Kingston upon Thames","2018",168729
+"E09000022","Lambeth","2018",328923
+"E09000023","Lewisham","2018",303127
+"E09000024","Merton","2018",216171
+"E09000025","Newham","2018",344570
+"E09000026","Redbridge","2018",308841
+"E09000027","Richmond upon Thames","2018",197119
+"E09000028","Southwark","2018",310492
+"E09000029","Sutton","2018",206286
+"E09000030","Tower Hamlets","2018",300050
+"E09000031","Waltham Forest","2018",279795
+"E09000032","Wandsworth","2018",331069
+"E09000033","Westminster","2018",209868
+"E06000035","Medway","2018",278827
+"E06000036","Bracknell Forest","2018",121046
+"E06000037","West Berkshire","2018",160953
+"E06000038","Reading","2018",174484
+"E06000039","Slough","2018",155915
+"E06000040","Windsor and Maidenhead","2018",153470
+"E06000041","Wokingham","2018",168734
+"E06000042","Milton Keynes","2018",278892
+"E06000043","Brighton and Hove","2018",281250
+"E06000044","Portsmouth","2018",211215
+"E06000045","Southampton","2018",250803
+"E06000046","Isle of Wight","2018",141665
+"E06000060","Buckinghamshire","2018",541983
+"E10000011","East Sussex","2018",544719
+"E10000014","Hampshire","2018",1378177
+"E10000016","Kent","2018",1552853
+"E10000025","Oxfordshire","2018",702259
+"E10000030","Surrey","2018",1186752
+"E10000032","West Sussex","2018",866248
+"E06000022","Bath and North East Somerset","2018",189489
+"E06000023","Bristol, City of","2018",467026
+"E06000024","North Somerset","2018",214360
+"E06000025","South Gloucestershire","2018",281719
+"E06000026","Plymouth","2018",265689
+"E06000027","Torbay","2018",138100
+"E06000030","Swindon","2018",230174
+"E06000052","Cornwall","2018",559961
+"E06000053","Isles of Scilly","2018",2166
+"E06000054","Wiltshire","2018",498703
+"E06000058","Bournemouth, Christchurch and Poole","2018",400064
+"E06000059","Dorset","2018",375604
+"E06000066","Somerset","2018",562159
+"E10000008","Devon","2018",789834
+"E10000013","Gloucestershire","2018",634653
+"W06000001","Isle of Anglesey","2018",68539
+"W06000002","Gwynedd","2018",118129
+"W06000003","Conwy","2018",114387
+"W06000004","Denbighshire","2018",94596
+"W06000005","Flintshire","2018",154587
+"W06000006","Wrexham","2018",136244
+"W06000008","Ceredigion","2018",71291
+"W06000009","Pembrokeshire","2018",121194
+"W06000010","Carmarthenshire","2018",185444
+"W06000011","Swansea","2018",239184
+"W06000012","Neath Port Talbot","2018",141342
+"W06000013","Bridgend","2018",143583
+"W06000014","Vale of Glamorgan","2018",129165
+"W06000015","Cardiff","2018",355125
+"W06000016","Rhondda Cynon Taf","2018",236685
+"W06000018","Caerphilly","2018",177277
+"W06000019","Blaenau Gwent","2018",67566
+"W06000020","Torfaen","2018",91130
+"W06000021","Monmouthshire","2018",91834
+"W06000022","Newport","2018",155222
+"W06000023","Powys","2018",131967
+"W06000024","Merthyr Tydfil","2018",59349
+"S12000005","Clackmannanshire","2018",51540
+"S12000006","Dumfries and Galloway","2018",146990
+"S12000008","East Ayrshire","2018",120810
+"S12000010","East Lothian","2018",107070
+"S12000011","East Renfrewshire","2018",95070
+"S12000013","Na h-Eileanan Siar","2018",26500
+"S12000014","Falkirk","2018",159090
+"S12000017","Highland","2018",234530
+"S12000018","Inverclyde","2018",79350
+"S12000019","Midlothian","2018",92220
+"S12000020","Moray","2018",94090
+"S12000021","North Ayrshire","2018",135130
+"S12000023","Orkney Islands","2018",21830
+"S12000026","Scottish Borders","2018",116190
+"S12000027","Shetland Islands","2018",23000
+"S12000028","South Ayrshire","2018",111990
+"S12000029","South Lanarkshire","2018",321320
+"S12000030","Stirling","2018",91940
+"S12000033","Aberdeen City","2018",222170
+"S12000034","Aberdeenshire","2018",262220
+"S12000035","Argyll and Bute","2018",87590
+"S12000036","City of Edinburgh","2018",503920
+"S12000038","Renfrewshire","2018",179510
+"S12000039","West Dunbartonshire","2018",89660
+"S12000040","West Lothian","2018",179270
+"S12000041","Angus","2018",115610
+"S12000042","Dundee City","2018",147770
+"S12000045","East Dunbartonshire","2018",108560
+"S12000047","Fife","2018",369270
+"S12000048","Perth and Kinross","2018",149350
+"S12000049","Glasgow City","2018",608190
+"S12000050","North Lanarkshire","2018",340350
+"N09000001","Antrim and Newtownabbey","2018",143952
+"N09000002","Armagh City, Banbridge and Craigavon","2018",214887
+"N09000003","Belfast","2018",343690
+"N09000004","Causeway Coast and Glens","2018",142404
+"N09000005","Derry City and Strabane","2018",150712
+"N09000006","Fermanagh and Omagh","2018",116329
+"N09000007","Lisburn and Castlereagh","2018",145644
+"N09000008","Mid and East Antrim","2018",138592
+"N09000009","Mid Ulster","2018",148028
+"N09000010","Newry, Mourne and Down","2018",180205
+"N09000011","Ards and North Down","2018",161816
+"E06000001","Hartlepool","2019",92401
+"E06000002","Middlesbrough","2019",142134
+"E06000003","Redcar and Cleveland","2019",136699
+"E06000004","Stockton-on-Tees","2019",196860
+"E06000005","Darlington","2019",106532
+"E06000047","County Durham","2019",518562
+"E06000057","Northumberland","2019",318027
+"E08000021","Newcastle upon Tyne","2019",297087
+"E08000022","North Tyneside","2019",207294
+"E08000023","South Tyneside","2019",148368
+"E08000024","Sunderland","2019",274277
+"E08000037","Gateshead","2019",198435
+"E06000006","Halton","2019",128456
+"E06000007","Warrington","2019",212245
+"E06000008","Blackburn with Darwen","2019",154066
+"E06000009","Blackpool","2019",142407
+"E06000049","Cheshire East","2019",390556
+"E06000050","Cheshire West and Chester","2019",353362
+"E06000063","Cumberland","2019",273009
+"E06000064","Westmorland and Furness","2019",226162
+"E08000001","Bolton","2019",294888
+"E08000002","Bury","2019",193763
+"E08000003","Manchester","2019",545947
+"E08000004","Oldham","2019",242077
+"E08000005","Rochdale","2019",222042
+"E08000006","Salford","2019",263611
+"E08000007","Stockport","2019",293172
+"E08000008","Tameside","2019",229952
+"E08000009","Trafford","2019",236121
+"E08000010","Wigan","2019",326386
+"E08000011","Knowsley","2019",151793
+"E08000012","Liverpool","2019",484687
+"E08000013","St. Helens","2019",181541
+"E08000014","Sefton","2019",278908
+"E08000015","Wirral","2019",320732
+"E10000017","Lancashire","2019",1217384
+"E06000010","Kingston upon Hull, City of","2019",268749
+"E06000011","East Riding of Yorkshire","2019",338944
+"E06000012","North East Lincolnshire","2019",157957
+"E06000013","North Lincolnshire","2019",170283
+"E06000014","York","2019",203877
+"E06000065","North Yorkshire","2019",610660
+"E08000016","Barnsley","2019",243558
+"E08000017","Doncaster","2019",308438
+"E08000018","Rotherham","2019",265991
+"E08000019","Sheffield","2019",556399
+"E08000032","Bradford","2019",545966
+"E08000033","Calderdale","2019",207729
+"E08000034","Kirklees","2019",433259
+"E08000035","Leeds","2019",804640
+"E08000036","Wakefield","2019",348201
+"E06000015","Derby","2019",263014
+"E06000016","Leicester","2019",369776
+"E06000017","Rutland","2019",40175
+"E06000018","Nottingham","2019",323160
+"E06000061","North Northamptonshire","2019",354848
+"E06000062","West Northamptonshire","2019",422168
+"E10000007","Derbyshire","2019",788880
+"E10000018","Leicestershire","2019",700817
+"E10000019","Lincolnshire","2019",761263
+"E10000024","Nottinghamshire","2019",819900
+"E06000019","Herefordshire, County of","2019",186373
+"E06000020","Telford and Wrekin","2019",182081
+"E06000021","Stoke-on-Trent","2019",259181
+"E06000051","Shropshire","2019",319729
+"E08000025","Birmingham","2019",1150646
+"E08000026","Coventry","2019",343715
+"E08000027","Dudley","2019",322090
+"E08000028","Sandwell","2019",340198
+"E08000029","Solihull","2019",216323
+"E08000030","Walsall","2019",284600
+"E08000031","Wolverhampton","2019",263519
+"E10000028","Staffordshire","2019",870117
+"E10000031","Warwickshire","2019",584155
+"E10000034","Worcestershire","2019",598250
+"E06000031","Peterborough","2019",213026
+"E06000032","Luton","2019",223106
+"E06000033","Southend-on-Sea","2019",182115
+"E06000034","Thurrock","2019",174924
+"E06000055","Bedford","2019",180651
+"E06000056","Central Bedfordshire","2019",284688
+"E10000003","Cambridgeshire","2019",668649
+"E10000012","Essex","2019",1489341
+"E10000015","Hertfordshire","2019",1193394
+"E10000020","Norfolk","2019",906964
+"E10000029","Suffolk","2019",757321
+"E09000001","City of London","2019",8765
+"E09000002","Barking and Dagenham","2019",218828
+"E09000003","Barnet","2019",390590
+"E09000004","Bexley","2019",246622
+"E09000005","Brent","2019",347424
+"E09000006","Bromley","2019",331192
+"E09000007","Camden","2019",217136
+"E09000008","Croydon","2019",390643
+"E09000009","Ealing","2019",367284
+"E09000010","Enfield","2019",335151
+"E09000011","Greenwich","2019",288205
+"E09000012","Hackney","2019",265825
+"E09000013","Hammersmith and Fulham","2019",188562
+"E09000014","Haringey","2019",273716
+"E09000015","Harrow","2019",262065
+"E09000016","Havering","2019",261296
+"E09000017","Hillingdon","2019",305641
+"E09000018","Hounslow","2019",289652
+"E09000019","Islington","2019",221994
+"E09000020","Kensington and Chelsea","2019",146805
+"E09000021","Kingston upon Thames","2019",169797
+"E09000022","Lambeth","2019",329513
+"E09000023","Lewisham","2019",305906
+"E09000024","Merton","2019",217219
+"E09000025","Newham","2019",349786
+"E09000026","Redbridge","2019",311780
+"E09000027","Richmond upon Thames","2019",198185
+"E09000028","Southwark","2019",312591
+"E09000029","Sutton","2019",208516
+"E09000030","Tower Hamlets","2019",305066
+"E09000031","Waltham Forest","2019",281015
+"E09000032","Wandsworth","2019",334558
+"E09000033","Westminster","2019",208415
+"E06000035","Medway","2019",279852
+"E06000036","Bracknell Forest","2019",121660
+"E06000037","West Berkshire","2019",160883
+"E06000038","Reading","2019",174288
+"E06000039","Slough","2019",157632
+"E06000040","Windsor and Maidenhead","2019",153893
+"E06000041","Wokingham","2019",171789
+"E06000042","Milton Keynes","2019",281434
+"E06000043","Brighton and Hove","2019",279920
+"E06000044","Portsmouth","2019",210412
+"E06000045","Southampton","2019",249428
+"E06000046","Isle of Wight","2019",141764
+"E06000060","Buckinghamshire","2019",545859
+"E10000011","East Sussex","2019",545261
+"E10000014","Hampshire","2019",1384378
+"E10000016","Kent","2019",1562840
+"E10000025","Oxfordshire","2019",708513
+"E10000030","Surrey","2019",1192224
+"E10000032","West Sussex","2019",871740
+"E06000022","Bath and North East Somerset","2019",190176
+"E06000023","Bristol, City of","2019",469920
+"E06000024","North Somerset","2019",215540
+"E06000025","South Gloucestershire","2019",284563
+"E06000026","Plymouth","2019",265041
+"E06000027","Torbay","2019",138754
+"E06000030","Swindon","2019",231934
+"E06000052","Cornwall","2019",563695
+"E06000053","Isles of Scilly","2019",2098
+"E06000054","Wiltshire","2019",502985
+"E06000058","Bournemouth, Christchurch and Poole","2019",400182
+"E06000059","Dorset","2019",377699
+"E06000066","Somerset","2019",564987
+"E10000008","Devon","2019",796542
+"E10000013","Gloucestershire","2019",638676
+"W06000001","Isle of Anglesey","2019",68278
+"W06000002","Gwynedd","2019",117584
+"W06000003","Conwy","2019",114196
+"W06000004","Denbighshire","2019",94766
+"W06000005","Flintshire","2019",154592
+"W06000006","Wrexham","2019",135899
+"W06000008","Ceredigion","2019",70639
+"W06000009","Pembrokeshire","2019",121432
+"W06000010","Carmarthenshire","2019",186125
+"W06000011","Swansea","2019",238707
+"W06000012","Neath Port Talbot","2019",141385
+"W06000013","Bridgend","2019",144500
+"W06000014","Vale of Glamorgan","2019",129802
+"W06000015","Cardiff","2019",357137
+"W06000016","Rhondda Cynon Taf","2019",237574
+"W06000018","Caerphilly","2019",176735
+"W06000019","Blaenau Gwent","2019",67382
+"W06000020","Torfaen","2019",91685
+"W06000021","Monmouthshire","2019",91730
+"W06000022","Newport","2019",156773
+"W06000023","Powys","2019",131556
+"W06000024","Merthyr Tydfil","2019",59255
+"S12000005","Clackmannanshire","2019",51660
+"S12000006","Dumfries and Galloway","2019",146810
+"S12000008","East Ayrshire","2019",120870
+"S12000010","East Lothian","2019",108510
+"S12000011","East Renfrewshire","2019",95410
+"S12000013","Na h-Eileanan Siar","2019",26340
+"S12000014","Falkirk","2019",159530
+"S12000017","Highland","2019",234510
+"S12000018","Inverclyde","2019",79150
+"S12000019","Midlothian","2019",93420
+"S12000020","Moray","2019",94170
+"S12000021","North Ayrshire","2019",134570
+"S12000023","Orkney Islands","2019",21870
+"S12000026","Scottish Borders","2019",116490
+"S12000027","Shetland Islands","2019",22910
+"S12000028","South Ayrshire","2019",112010
+"S12000029","South Lanarkshire","2019",323120
+"S12000030","Stirling","2019",92100
+"S12000033","Aberdeen City","2019",222760
+"S12000034","Aberdeenshire","2019",261900
+"S12000035","Argyll and Bute","2019",87360
+"S12000036","City of Edinburgh","2019",508280
+"S12000038","Renfrewshire","2019",181040
+"S12000039","West Dunbartonshire","2019",89560
+"S12000040","West Lothian","2019",179740
+"S12000041","Angus","2019",115530
+"S12000042","Dundee City","2019",148290
+"S12000045","East Dunbartonshire","2019",108870
+"S12000047","Fife","2019",370620
+"S12000048","Perth and Kinross","2019",149740
+"S12000049","Glasgow City","2019",612490
+"S12000050","North Lanarkshire","2019",341570
+"N09000001","Antrim and Newtownabbey","2019",145152
+"N09000002","Armagh City, Banbridge and Craigavon","2019",217069
+"N09000003","Belfast","2019",345391
+"N09000004","Causeway Coast and Glens","2019",142776
+"N09000005","Derry City and Strabane","2019",151236
+"N09000006","Fermanagh and Omagh","2019",116797
+"N09000007","Lisburn and Castlereagh","2019",147467
+"N09000008","Mid and East Antrim","2019",139066
+"N09000009","Mid Ulster","2019",149230
+"N09000010","Newry, Mourne and Down","2019",181528
+"N09000011","Ards and North Down","2019",162807
+"E06000001","Hartlepool","2020",92202
+"E06000002","Middlesbrough","2020",142459
+"E06000003","Redcar and Cleveland","2020",136571
+"E06000004","Stockton-on-Tees","2020",196388
+"E06000005","Darlington","2020",106827
+"E06000047","County Durham","2020",519204
+"E06000057","Northumberland","2020",318490
+"E08000021","Newcastle upon Tyne","2020",298426
+"E08000022","North Tyneside","2020",208015
+"E08000023","South Tyneside","2020",147919
+"E08000024","Sunderland","2020",273583
+"E08000037","Gateshead","2020",197342
+"E06000006","Halton","2020",128508
+"E06000007","Warrington","2020",211627
+"E06000008","Blackburn with Darwen","2020",154564
+"E06000009","Blackpool","2020",141560
+"E06000049","Cheshire East","2020",393203
+"E06000050","Cheshire West and Chester","2020",354738
+"E06000063","Cumberland","2020",272444
+"E06000064","Westmorland and Furness","2020",225995
+"E08000001","Bolton","2020",295712
+"E08000002","Bury","2020",193604
+"E08000003","Manchester","2020",547340
+"E08000004","Oldham","2020",242181
+"E08000005","Rochdale","2020",223024
+"E08000006","Salford","2020",266090
+"E08000007","Stockport","2020",293851
+"E08000008","Tameside","2020",230521
+"E08000009","Trafford","2020",235937
+"E08000010","Wigan","2020",327850
+"E08000011","Knowsley","2020",153408
+"E08000012","Liverpool","2020",483348
+"E08000013","St. Helens","2020",182102
+"E08000014","Sefton","2020",278621
+"E08000015","Wirral","2020",320249
+"E10000017","Lancashire","2020",1224128
+"E06000010","Kingston upon Hull, City of","2020",267591
+"E06000011","East Riding of Yorkshire","2020",341050
+"E06000012","North East Lincolnshire","2020",157313
+"E06000013","North Lincolnshire","2020",170034
+"E06000014","York","2020",202169
+"E06000065","North Yorkshire","2020",610899
+"E08000016","Barnsley","2020",244201
+"E08000017","Doncaster","2020",308185
+"E08000018","Rotherham","2020",265593
+"E08000019","Sheffield","2020",555036
+"E08000032","Bradford","2020",547141
+"E08000033","Calderdale","2020",206976
+"E08000034","Kirklees","2020",432878
+"E08000035","Leeds","2020",808443
+"E08000036","Wakefield","2020",350978
+"E06000015","Derby","2020",261999
+"E06000016","Leicester","2020",368922
+"E06000017","Rutland","2020",40633
+"E06000018","Nottingham","2020",322822
+"E06000061","North Northamptonshire","2020",356437
+"E06000062","West Northamptonshire","2020",422559
+"E10000007","Derbyshire","2020",790833
+"E10000018","Leicestershire","2020",705536
+"E10000019","Lincolnshire","2020",763610
+"E10000024","Nottinghamshire","2020",822118
+"E06000019","Herefordshire, County of","2020",185886
+"E06000020","Telford and Wrekin","2020",183483
+"E06000021","Stoke-on-Trent","2020",258866
+"E06000051","Shropshire","2020",321054
+"E08000025","Birmingham","2020",1148692
+"E08000026","Coventry","2020",344702
+"E08000027","Dudley","2020",322513
+"E08000028","Sandwell","2020",341436
+"E08000029","Solihull","2020",216432
+"E08000030","Walsall","2020",284578
+"E08000031","Wolverhampton","2020",263123
+"E10000028","Staffordshire","2020",872087
+"E10000031","Warwickshire","2020",589253
+"E10000034","Worcestershire","2020",599819
+"E06000031","Peterborough","2020",213718
+"E06000032","Luton","2020",224132
+"E06000033","Southend-on-Sea","2020",181276
+"E06000034","Thurrock","2020",175803
+"E06000055","Bedford","2020",182346
+"E06000056","Central Bedfordshire","2020",289105
+"E10000003","Cambridgeshire","2020",671281
+"E10000012","Essex","2020",1495515
+"E10000015","Hertfordshire","2020",1198052
+"E10000020","Norfolk","2020",909883
+"E10000029","Suffolk","2020",756668
+"E09000001","City of London","2020",8331
+"E09000002","Barking and Dagenham","2020",219227
+"E09000003","Barnet","2020",391046
+"E09000004","Bexley","2020",246924
+"E09000005","Brent","2020",343988
+"E09000006","Bromley","2020",331247
+"E09000007","Camden","2020",214768
+"E09000008","Croydon","2020",392101
+"E09000009","Ealing","2020",367936
+"E09000010","Enfield","2020",333149
+"E09000011","Greenwich","2020",288384
+"E09000012","Hackney","2020",263782
+"E09000013","Hammersmith and Fulham","2020",186555
+"E09000014","Haringey","2020",269534
+"E09000015","Harrow","2020",262281
+"E09000016","Havering","2020",261906
+"E09000017","Hillingdon","2020",306460
+"E09000018","Hounslow","2020",289773
+"E09000019","Islington","2020",221018
+"E09000020","Kensington and Chelsea","2020",144874
+"E09000021","Kingston upon Thames","2020",169770
+"E09000022","Lambeth","2020",325527
+"E09000023","Lewisham","2020",304169
+"E09000024","Merton","2020",217101
+"E09000025","Newham","2020",350025
+"E09000026","Redbridge","2020",311750
+"E09000027","Richmond upon Thames","2020",197797
+"E09000028","Southwark","2020",312055
+"E09000029","Sutton","2020",209921
+"E09000030","Tower Hamlets","2020",306780
+"E09000031","Waltham Forest","2020",279527
+"E09000032","Wandsworth","2020",333678
+"E09000033","Westminster","2020",205624
+"E06000035","Medway","2020",280364
+"E06000036","Bracknell Forest","2020",123188
+"E06000037","West Berkshire","2020",161026
+"E06000038","Reading","2020",173879
+"E06000039","Slough","2020",158281
+"E06000040","Windsor and Maidenhead","2020",153991
+"E06000041","Wokingham","2020",174708
+"E06000042","Milton Keynes","2020",283707
+"E06000043","Brighton and Hove","2020",278496
+"E06000044","Portsmouth","2020",209142
+"E06000045","Southampton","2020",248679
+"E06000046","Isle of Wight","2020",140915
+"E06000060","Buckinghamshire","2020",549066
+"E10000011","East Sussex","2020",544582
+"E10000014","Hampshire","2020",1391311
+"E10000016","Kent","2020",1567971
+"E10000025","Oxfordshire","2020",714766
+"E10000030","Surrey","2020",1195847
+"E10000032","West Sussex","2020",875354
+"E06000022","Bath and North East Somerset","2020",191974
+"E06000023","Bristol, City of","2020",471851
+"E06000024","North Somerset","2020",215850
+"E06000025","South Gloucestershire","2020",287182
+"E06000026","Plymouth","2020",264830
+"E06000027","Torbay","2020",138695
+"E06000030","Swindon","2020",232574
+"E06000052","Cornwall","2020",565045
+"E06000053","Isles of Scilly","2020",2030
+"E06000054","Wiltshire","2020",507047
+"E06000058","Bournemouth, Christchurch and Poole","2020",399564
+"E06000059","Dorset","2020",377670
+"E06000066","Somerset","2020",566310
+"E10000008","Devon","2020",800796
+"E10000013","Gloucestershire","2020",640572
+"W06000001","Isle of Anglesey","2020",68794
+"W06000002","Gwynedd","2020",118180
+"W06000003","Conwy","2020",114651
+"W06000004","Denbighshire","2020",95558
+"W06000005","Flintshire","2020",155004
+"W06000006","Wrexham","2020",135980
+"W06000008","Ceredigion","2020",71421
+"W06000009","Pembrokeshire","2020",122572
+"W06000010","Carmarthenshire","2020",187391
+"W06000011","Swansea","2020",238992
+"W06000012","Neath Port Talbot","2020",142308
+"W06000013","Bridgend","2020",145434
+"W06000014","Vale of Glamorgan","2020",131224
+"W06000015","Cardiff","2020",360287
+"W06000016","Rhondda Cynon Taf","2020",238039
+"W06000018","Caerphilly","2020",176805
+"W06000019","Blaenau Gwent","2020",67219
+"W06000020","Torfaen","2020",92337
+"W06000021","Monmouthshire","2020",92456
+"W06000022","Newport","2020",158438
+"W06000023","Powys","2020",132199
+"W06000024","Merthyr Tydfil","2020",59194
+"S12000005","Clackmannanshire","2020",51400
+"S12000006","Dumfries and Galloway","2020",146090
+"S12000008","East Ayrshire","2020",120340
+"S12000010","East Lothian","2020",109510
+"S12000011","East Renfrewshire","2020",95820
+"S12000013","Na h-Eileanan Siar","2020",26080
+"S12000014","Falkirk","2020",158990
+"S12000017","Highland","2020",233910
+"S12000018","Inverclyde","2020",78580
+"S12000019","Midlothian","2020",94180
+"S12000020","Moray","2020",93870
+"S12000021","North Ayrshire","2020",134040
+"S12000023","Orkney Islands","2020",21970
+"S12000026","Scottish Borders","2020",116380
+"S12000027","Shetland Islands","2020",22890
+"S12000028","South Ayrshire","2020",111470
+"S12000029","South Lanarkshire","2020",323620
+"S12000030","Stirling","2020",92090
+"S12000033","Aberdeen City","2020",222710
+"S12000034","Aberdeenshire","2020",261510
+"S12000035","Argyll and Bute","2020",87160
+"S12000036","City of Edinburgh","2020",509550
+"S12000038","Renfrewshire","2020",181610
+"S12000039","West Dunbartonshire","2020",88990
+"S12000040","West Lothian","2020",179920
+"S12000041","Angus","2020",114990
+"S12000042","Dundee City","2020",148070
+"S12000045","East Dunbartonshire","2020",108880
+"S12000047","Fife","2020",370760
+"S12000048","Perth and Kinross","2020",149410
+"S12000049","Glasgow City","2020",612710
+"S12000050","North Lanarkshire","2020",341400
+"N09000001","Antrim and Newtownabbey","2020",145563
+"N09000002","Armagh City, Banbridge and Craigavon","2020",218162
+"N09000003","Belfast","2020",344994
+"N09000004","Causeway Coast and Glens","2020",142507
+"N09000005","Derry City and Strabane","2020",150831
+"N09000006","Fermanagh and Omagh","2020",116594
+"N09000007","Lisburn and Castlereagh","2020",148102
+"N09000008","Mid and East Antrim","2020",139134
+"N09000009","Mid Ulster","2020",149747
+"N09000010","Newry, Mourne and Down","2020",181683
+"N09000011","Ards and North Down","2020",163206
+"E06000001","Hartlepool","2021",92575
+"E06000002","Middlesbrough","2021",143943
+"E06000003","Redcar and Cleveland","2021",136605
+"E06000004","Stockton-on-Tees","2021",197032
+"E06000005","Darlington","2021",108210
+"E06000047","County Durham","2021",521447
+"E06000057","Northumberland","2021",321532
+"E08000021","Newcastle upon Tyne","2021",298545
+"E08000022","North Tyneside","2021",209128
+"E08000023","South Tyneside","2021",147919
+"E08000024","Sunderland","2021",274378
+"E08000037","Gateshead","2021",196179
+"E06000006","Halton","2021",128570
+"E06000007","Warrington","2021",211182
+"E06000008","Blackburn with Darwen","2021",154954
+"E06000009","Blackpool","2021",140976
+"E06000049","Cheshire East","2021",400474
+"E06000050","Cheshire West and Chester","2021",357730
+"E06000063","Cumberland","2021",273788
+"E06000064","Westmorland and Furness","2021",226941
+"E08000001","Bolton","2021",296169
+"E08000002","Bury","2021",193866
+"E08000003","Manchester","2021",550630
+"E08000004","Oldham","2021",242003
+"E08000005","Rochdale","2021",224127
+"E08000006","Salford","2021",270866
+"E08000007","Stockport","2021",295268
+"E08000008","Tameside","2021",231220
+"E08000009","Trafford","2021",235586
+"E08000010","Wigan","2021",329796
+"E08000011","Knowsley","2021",154978
+"E08000012","Liverpool","2021",485022
+"E08000013","St. Helens","2021",183394
+"E08000014","Sefton","2021",279693
+"E08000015","Wirral","2021",320631
+"E10000017","Lancashire","2021",1236228
+"E06000010","Kingston upon Hull, City of","2021",266516
+"E06000011","East Riding of Yorkshire","2021",343145
+"E06000012","North East Lincolnshire","2021",157188
+"E06000013","North Lincolnshire","2021",169929
+"E06000014","York","2021",201851
+"E06000065","North Yorkshire","2021",618627
+"E08000016","Barnsley","2021",244887
+"E08000017","Doncaster","2021",308697
+"E08000018","Rotherham","2021",266173
+"E08000019","Sheffield","2021",555035
+"E08000032","Bradford","2021",546839
+"E08000033","Calderdale","2021",206828
+"E08000034","Kirklees","2021",433458
+"E08000035","Leeds","2021",809479
+"E08000036","Wakefield","2021",353803
+"E06000015","Derby","2021",261260
+"E06000016","Leicester","2021",366940
+"E06000017","Rutland","2021",41342
+"E06000018","Nottingham","2021",319978
+"E06000061","North Northamptonshire","2021",360418
+"E06000062","West Northamptonshire","2021",426707
+"E10000007","Derbyshire","2021",796710
+"E10000018","Leicestershire","2021",712632
+"E10000019","Lincolnshire","2021",769440
+"E10000024","Nottinghamshire","2021",826132
+"E06000019","Herefordshire, County of","2021",187522
+"E06000020","Telford and Wrekin","2021",185857
+"E06000021","Stoke-on-Trent","2021",258102
+"E06000051","Shropshire","2021",324669
+"E08000025","Birmingham","2021",1143285
+"E08000026","Coventry","2021",344151
+"E08000027","Dudley","2021",323591
+"E08000028","Sandwell","2021",341895
+"E08000029","Solihull","2021",216677
+"E08000030","Walsall","2021",284392
+"E08000031","Wolverhampton","2021",264260
+"E10000028","Staffordshire","2021",877808
+"E10000031","Warwickshire","2021",599115
+"E10000034","Worcestershire","2021",604902
+"E06000031","Peterborough","2021",216470
+"E06000032","Luton","2021",224958
+"E06000033","Southend-on-Sea","2021",180655
+"E06000034","Thurrock","2021",175933
+"E06000055","Bedford","2021",185796
+"E06000056","Central Bedfordshire","2021",295651
+"E10000003","Cambridgeshire","2021",680747
+"E10000012","Essex","2021",1506726
+"E10000015","Hertfordshire","2021",1200899
+"E10000020","Norfolk","2021",918462
+"E10000029","Suffolk","2021",763349
+"E09000001","City of London","2021",8689
+"E09000002","Barking and Dagenham","2021",218714
+"E09000003","Barnet","2021",388955
+"E09000004","Bexley","2021",246637
+"E09000005","Brent","2021",339248
+"E09000006","Bromley","2021",329899
+"E09000007","Camden","2021",210968
+"E09000008","Croydon","2021",390691
+"E09000009","Ealing","2021",366762
+"E09000010","Enfield","2021",329876
+"E09000011","Greenwich","2021",289537
+"E09000012","Hackney","2021",260082
+"E09000013","Hammersmith and Fulham","2021",183310
+"E09000014","Haringey","2021",264317
+"E09000015","Harrow","2021",261159
+"E09000016","Havering","2021",262086
+"E09000017","Hillingdon","2021",305107
+"E09000018","Hounslow","2021",288164
+"E09000019","Islington","2021",217050
+"E09000020","Kensington and Chelsea","2021",144266
+"E09000021","Kingston upon Thames","2021",167992
+"E09000022","Lambeth","2021",317691
+"E09000023","Lewisham","2021",300013
+"E09000024","Merton","2021",215426
+"E09000025","Newham","2021",351256
+"E09000026","Redbridge","2021",310130
+"E09000027","Richmond upon Thames","2021",195315
+"E09000028","Southwark","2021",306762
+"E09000029","Sutton","2021",209617
+"E09000030","Tower Hamlets","2021",312715
+"E09000031","Waltham Forest","2021",278147
+"E09000032","Wandsworth","2021",328429
+"E09000033","Westminster","2021",205759
+"E06000035","Medway","2021",279903
+"E06000036","Bracknell Forest","2021",125195
+"E06000037","West Berkshire","2021",161864
+"E06000038","Reading","2021",173371
+"E06000039","Slough","2021",158448
+"E06000040","Windsor and Maidenhead","2021",153922
+"E06000041","Wokingham","2021",178231
+"E06000042","Milton Keynes","2021",288312
+"E06000043","Brighton and Hove","2021",276454
+"E06000044","Portsmouth","2021",207119
+"E06000045","Southampton","2021",247672
+"E06000046","Isle of Wight","2021",140885
+"E06000060","Buckinghamshire","2021",555161
+"E10000011","East Sussex","2021",546861
+"E10000014","Hampshire","2021",1406110
+"E10000016","Kent","2021",1578552
+"E10000025","Oxfordshire","2021",726727
+"E10000030","Surrey","2021",1205994
+"E10000032","West Sussex","2021",885048
+"E06000022","Bath and North East Somerset","2021",192419
+"E06000023","Bristol, City of","2021",471285
+"E06000024","North Somerset","2021",217385
+"E06000025","South Gloucestershire","2021",290886
+"E06000026","Plymouth","2021",264768
+"E06000027","Torbay","2021",139440
+"E06000030","Swindon","2021",233760
+"E06000052","Cornwall","2021",571948
+"E06000053","Isles of Scilly","2021",2271
+"E06000054","Wiltshire","2021",513240
+"E06000058","Bournemouth, Christchurch and Poole","2021",400155
+"E06000059","Dorset","2021",381245
+"E06000066","Somerset","2021",573100
+"E10000008","Devon","2021",814435
+"E10000013","Gloucestershire","2021",646485
+"W06000001","Isle of Anglesey","2021",68937
+"W06000002","Gwynedd","2021",117072
+"W06000003","Conwy","2021",114788
+"W06000004","Denbighshire","2021",96047
+"W06000005","Flintshire","2021",155045
+"W06000006","Wrexham","2021",135152
+"W06000008","Ceredigion","2021",70676
+"W06000009","Pembrokeshire","2021",123633
+"W06000010","Carmarthenshire","2021",188172
+"W06000011","Swansea","2021",237897
+"W06000012","Neath Port Talbot","2021",141934
+"W06000013","Bridgend","2021",145738
+"W06000014","Vale of Glamorgan","2021",132491
+"W06000015","Cardiff","2021",359824
+"W06000016","Rhondda Cynon Taf","2021",237545
+"W06000018","Caerphilly","2021",175999
+"W06000019","Blaenau Gwent","2021",66989
+"W06000020","Torfaen","2021",92454
+"W06000021","Monmouthshire","2021",93163
+"W06000022","Newport","2021",159687
+"W06000023","Powys","2021",133521
+"W06000024","Merthyr Tydfil","2021",58869
+"S12000005","Clackmannanshire","2021",51600
+"S12000006","Dumfries and Galloway","2021",146250
+"S12000008","East Ayrshire","2021",120500
+"S12000010","East Lothian","2021",111340
+"S12000011","East Renfrewshire","2021",96210
+"S12000013","Na h-Eileanan Siar","2021",26160
+"S12000014","Falkirk","2021",158760
+"S12000017","Highland","2021",235850
+"S12000018","Inverclyde","2021",78390
+"S12000019","Midlothian","2021",95670
+"S12000020","Moray","2021",94270
+"S12000021","North Ayrshire","2021",133860
+"S12000023","Orkney Islands","2021",22030
+"S12000026","Scottish Borders","2021",117080
+"S12000027","Shetland Islands","2021",22960
+"S12000028","South Ayrshire","2021",111560
+"S12000029","South Lanarkshire","2021",325390
+"S12000030","Stirling","2021",91470
+"S12000033","Aberdeen City","2021",220630
+"S12000034","Aberdeenshire","2021",263140
+"S12000035","Argyll and Bute","2021",87960
+"S12000036","City of Edinburgh","2021",505750
+"S12000038","Renfrewshire","2021",182330
+"S12000039","West Dunbartonshire","2021",88510
+"S12000040","West Lothian","2021",180850
+"S12000041","Angus","2021",114950
+"S12000042","Dundee City","2021",146790
+"S12000045","East Dunbartonshire","2021",108920
+"S12000047","Fife","2021",370880
+"S12000048","Perth and Kinross","2021",150700
+"S12000049","Glasgow City","2021",610860
+"S12000050","North Lanarkshire","2021",341280
+"N09000001","Antrim and Newtownabbey","2021",145852
+"N09000002","Armagh City, Banbridge and Craigavon","2021",219127
+"N09000003","Belfast","2021",344992
+"N09000004","Causeway Coast and Glens","2021",141664
+"N09000005","Derry City and Strabane","2021",150834
+"N09000006","Fermanagh and Omagh","2021",116926
+"N09000007","Lisburn and Castlereagh","2021",149272
+"N09000008","Mid and East Antrim","2021",139127
+"N09000009","Mid Ulster","2021",150598
+"N09000010","Newry, Mourne and Down","2021",182345
+"N09000011","Ards and North Down","2021",163827
+"E06000001","Hartlepool","2022",94161
+"E06000002","Middlesbrough","2022",149339
+"E06000003","Redcar and Cleveland","2022",137233
+"E06000004","Stockton-on-Tees","2022",200753
+"E06000005","Darlington","2022",109461
+"E06000047","County Durham","2022",527755
+"E06000057","Northumberland","2022",324627
+"E08000021","Newcastle upon Tyne","2022",304886
+"E08000022","North Tyneside","2022",210772
+"E08000023","South Tyneside","2022",148987
+"E08000024","Sunderland","2022",278013
+"E08000037","Gateshead","2022",198599
+"E06000006","Halton","2022",129449
+"E06000007","Warrington","2022",211756
+"E06000008","Blackburn with Darwen","2022",156268
+"E06000009","Blackpool","2022",141680
+"E06000049","Cheshire East","2022",407083
+"E06000050","Cheshire West and Chester","2022",362076
+"E06000063","Cumberland","2022",275445
+"E06000064","Westmorland and Furness","2022",227732
+"E08000001","Bolton","2022",299957
+"E08000002","Bury","2022",195046
+"E08000003","Manchester","2022",569103
+"E08000004","Oldham","2022",244885
+"E08000005","Rochdale","2022",227715
+"E08000006","Salford","2022",280044
+"E08000007","Stockport","2022",297386
+"E08000008","Tameside","2022",233318
+"E08000009","Trafford","2022",237156
+"E08000010","Wigan","2022",334675
+"E08000011","Knowsley","2022",157227
+"E08000012","Liverpool","2022",493693
+"E08000013","St. Helens","2022",185001
+"E08000014","Sefton","2022",281247
+"E08000015","Wirral","2022",322674
+"E10000017","Lancashire","2022",1255669
+"E06000010","Kingston upon Hull, City of","2022",268768
+"E06000011","East Riding of Yorkshire","2022",346600
+"E06000012","North East Lincolnshire","2022",157842
+"E06000013","North Lincolnshire","2022",170125
+"E06000014","York","2022",204748
+"E06000065","North Yorkshire","2022",624055
+"E08000016","Barnsley","2022",246737
+"E08000017","Doncaster","2022",311395
+"E08000018","Rotherham","2022",268707
+"E08000019","Sheffield","2022",565987
+"E08000032","Bradford","2022",551522
+"E08000033","Calderdale","2022",207896
+"E08000034","Kirklees","2022",438486
+"E08000035","Leeds","2022",820294
+"E08000036","Wakefield","2022",357926
+"E06000015","Derby","2022",264321
+"E06000016","Leicester","2022",373086
+"E06000017","Rutland","2022",41165
+"E06000018","Nottingham","2022",326572
+"E06000061","North Northamptonshire","2022",363174
+"E06000062","West Northamptonshire","2022",429682
+"E10000007","Derbyshire","2022",803678
+"E10000018","Leicestershire","2022",723185
+"E10000019","Lincolnshire","2022",776038
+"E10000024","Nottinghamshire","2022",835376
+"E06000019","Herefordshire, County of","2022",188518
+"E06000020","Telford and Wrekin","2022",189000
+"E06000021","Stoke-on-Trent","2022",260624
+"E06000051","Shropshire","2022",327352
+"E08000025","Birmingham","2022",1153593
+"E08000026","Coventry","2022",351434
+"E08000027","Dudley","2022",325464
+"E08000028","Sandwell","2022",345697
+"E08000029","Solihull","2022",217957
+"E08000030","Walsall","2022",286804
+"E08000031","Wolverhampton","2022",269036
+"E10000028","Staffordshire","2022",886508
+"E10000031","Warwickshire","2022",608712
+"E10000034","Worcestershire","2022",609554
+"E06000031","Peterborough","2022",218017
+"E06000032","Luton","2022",227546
+"E06000033","Southend-on-Sea","2022",180810
+"E06000034","Thurrock","2022",176778
+"E06000055","Bedford","2022",187624
+"E06000056","Central Bedfordshire","2022",301829
+"E10000003","Cambridgeshire","2022",690139
+"E10000012","Essex","2022",1519902
+"E10000015","Hertfordshire","2022",1205558
+"E10000020","Norfolk","2022",925499
+"E10000029","Suffolk","2022",768812
+"E09000001","City of London","2022",11615
+"E09000002","Barking and Dagenham","2022",220392
+"E09000003","Barnet","2022",390371
+"E09000004","Bexley","2022",247875
+"E09000005","Brent","2022",341505
+"E09000006","Bromley","2022",329930
+"E09000007","Camden","2022",217352
+"E09000008","Croydon","2022",393547
+"E09000009","Ealing","2022",370315
+"E09000010","Enfield","2022",326867
+"E09000011","Greenwich","2022",292381
+"E09000012","Hackney","2022",261814
+"E09000013","Hammersmith and Fulham","2022",185822
+"E09000014","Haringey","2022",262078
+"E09000015","Harrow","2022",261798
+"E09000016","Havering","2022",264786
+"E09000017","Hillingdon","2022",312162
+"E09000018","Hounslow","2022",289196
+"E09000019","Islington","2022",219769
+"E09000020","Kensington and Chelsea","2022",146336
+"E09000021","Kingston upon Thames","2022",169076
+"E09000022","Lambeth","2022",317657
+"E09000023","Lewisham","2022",299164
+"E09000024","Merton","2022",215105
+"E09000025","Newham","2022",357327
+"E09000026","Redbridge","2022",311629
+"E09000027","Richmond upon Thames","2022",195295
+"E09000028","Southwark","2022",309327
+"E09000029","Sutton","2022",210369
+"E09000030","Tower Hamlets","2022",324881
+"E09000031","Waltham Forest","2022",275847
+"E09000032","Wandsworth","2022",330447
+"E09000033","Westminster","2022",209333
+"E06000035","Medway","2022",282750
+"E06000036","Bracknell Forest","2022",127160
+"E06000037","West Berkshire","2022",162484
+"E06000038","Reading","2022",176178
+"E06000039","Slough","2022",159732
+"E06000040","Windsor and Maidenhead","2022",155069
+"E06000041","Wokingham","2022",181318
+"E06000042","Milton Keynes","2022",292584
+"E06000043","Brighton and Hove","2022",278000
+"E06000044","Portsmouth","2022",209599
+"E06000045","Southampton","2022",252178
+"E06000046","Isle of Wight","2022",140756
+"E06000060","Buckinghamshire","2022",561180
+"E10000011","East Sussex","2022",551145
+"E10000014","Hampshire","2022",1417953
+"E10000016","Kent","2022",1594860
+"E10000025","Oxfordshire","2022",738911
+"E10000030","Surrey","2022",1217915
+"E10000032","West Sussex","2022",893198
+"E06000022","Bath and North East Somerset","2022",195467
+"E06000023","Bristol, City of","2022",479639
+"E06000024","North Somerset","2022",219064
+"E06000025","South Gloucestershire","2022",295391
+"E06000026","Plymouth","2022",267507
+"E06000027","Torbay","2022",139435
+"E06000030","Swindon","2022",236046
+"E06000052","Cornwall","2022",575591
+"E06000053","Isles of Scilly","2022",2340
+"E06000054","Wiltshire","2022",516185
+"E06000058","Bournemouth, Christchurch and Poole","2022",402784
+"E06000059","Dorset","2022",383509
+"E06000066","Somerset","2022",577349
+"E10000008","Devon","2022",825809
+"E10000013","Gloucestershire","2022",652938
+"W06000001","Isle of Anglesey","2022",69107
+"W06000002","Gwynedd","2022",118089
+"W06000003","Conwy","2022",114390
+"W06000004","Denbighshire","2022",96652
+"W06000005","Flintshire","2022",155422
+"W06000006","Wrexham","2022",135684
+"W06000008","Ceredigion","2022",71956
+"W06000009","Pembrokeshire","2022",124425
+"W06000010","Carmarthenshire","2022",189194
+"W06000011","Swansea","2022",242812
+"W06000012","Neath Port Talbot","2022",142291
+"W06000013","Bridgend","2022",146173
+"W06000014","Vale of Glamorgan","2022",133695
+"W06000015","Cardiff","2022",369851
+"W06000016","Rhondda Cynon Taf","2022",239494
+"W06000018","Caerphilly","2022",176156
+"W06000019","Blaenau Gwent","2022",66948
+"W06000020","Torfaen","2022",92896
+"W06000021","Monmouthshire","2022",94049
+"W06000022","Newport","2022",162042
+"W06000023","Powys","2022",133989
+"W06000024","Merthyr Tydfil","2022",58881
+"S12000005","Clackmannanshire","2022",51750
+"S12000006","Dumfries and Galloway","2022",145770
+"S12000008","East Ayrshire","2022",120400
+"S12000010","East Lothian","2022",112460
+"S12000011","East Renfrewshire","2022",97170
+"S12000013","Na h-Eileanan Siar","2022",26120
+"S12000014","Falkirk","2022",158450
+"S12000017","Highland","2022",235710
+"S12000018","Inverclyde","2022",78350
+"S12000019","Midlothian","2022",97040
+"S12000020","Moray","2022",94300
+"S12000021","North Ayrshire","2022",133490
+"S12000023","Orkney Islands","2022",22030
+"S12000026","Scottish Borders","2022",116820
+"S12000027","Shetland Islands","2022",23020
+"S12000028","South Ayrshire","2022",111560
+"S12000029","South Lanarkshire","2022",327460
+"S12000030","Stirling","2022",92610
+"S12000033","Aberdeen City","2022",224250
+"S12000034","Aberdeenshire","2022",263750
+"S12000035","Argyll and Bute","2022",87930
+"S12000036","City of Edinburgh","2022",514570
+"S12000038","Renfrewshire","2022",184370
+"S12000039","West Dunbartonshire","2022",88270
+"S12000040","West Lothian","2022",181730
+"S12000041","Angus","2022",114670
+"S12000042","Dundee City","2022",148470
+"S12000045","East Dunbartonshire","2022",108990
+"S12000047","Fife","2022",371390
+"S12000048","Perth and Kinross","2022",151130
+"S12000049","Glasgow City","2022",622050
+"S12000050","North Lanarkshire","2022",340920
+"N09000001","Antrim and Newtownabbey","2022",146148
+"N09000002","Armagh City, Banbridge and Craigavon","2022",220271
+"N09000003","Belfast","2022",348005
+"N09000004","Causeway Coast and Glens","2022",141316
+"N09000005","Derry City and Strabane","2022",150836
+"N09000006","Fermanagh and Omagh","2022",116994
+"N09000007","Lisburn and Castlereagh","2022",149915
+"N09000008","Mid and East Antrim","2022",139200
+"N09000009","Mid Ulster","2022",151001
+"N09000010","Newry, Mourne and Down","2022",182634
+"N09000011","Ards and North Down","2022",164223
+"E06000001","Hartlepool","2023",95942
+"E06000002","Middlesbrough","2023",153639
+"E06000003","Redcar and Cleveland","2023",138115
+"E06000004","Stockton-on-Tees","2023",203768
+"E06000005","Darlington","2023",110925
+"E06000047","County Durham","2023",533997
+"E06000057","Northumberland","2023",327865
+"E08000021","Newcastle upon Tyne","2023",313522
+"E08000022","North Tyneside","2023",212705
+"E08000023","South Tyneside","2023",150124
+"E08000024","Sunderland","2023",283606
+"E08000037","Gateshead","2023",200597
+"E06000006","Halton","2023",130384
+"E06000007","Warrington","2023",213598
+"E06000008","Blackburn with Darwen","2023",159189
+"E06000009","Blackpool","2023",143070
+"E06000049","Cheshire East","2023",414836
+"E06000050","Cheshire West and Chester","2023",366665
+"E06000063","Cumberland","2023",278070
+"E06000064","Westmorland and Furness","2023",228646
+"E08000001","Bolton","2023",305575
+"E08000002","Bury","2023",196719
+"E08000003","Manchester","2023",581302
+"E08000004","Oldham","2023",247969
+"E08000005","Rochdale","2023",231217
+"E08000006","Salford","2023",287178
+"E08000007","Stockport","2023",300326
+"E08000008","Tameside","2023",236142
+"E08000009","Trafford","2023",238976
+"E08000010","Wigan","2023",340208
+"E08000011","Knowsley","2023",159672
+"E08000012","Liverpool","2023",503216
+"E08000013","St. Helens","2023",186929
+"E08000014","Sefton","2023",283720
+"E08000015","Wirral","2023",325583
+"E10000017","Lancashire","2023",1275103
+"E06000010","Kingston upon Hull, City of","2023",273069
+"E06000011","East Riding of Yorkshire","2023",351237
+"E06000012","North East Lincolnshire","2023",158663
+"E06000013","North Lincolnshire","2023",170477
+"E06000014","York","2023",206746
+"E06000065","North Yorkshire","2023",628846
+"E08000016","Barnsley","2023",249144
+"E08000017","Doncaster","2023",315428
+"E08000018","Rotherham","2023",272648
+"E08000019","Sheffield","2023",575586
+"E08000032","Bradford","2023",559071
+"E08000033","Calderdale","2023",209334
+"E08000034","Kirklees","2023",443745
+"E08000035","Leeds","2023",833516
+"E08000036","Wakefield","2023",363013
+"E06000015","Derby","2023",269903
+"E06000016","Leicester","2023",382696
+"E06000017","Rutland","2023",40807
+"E06000018","Nottingham","2023",327186
+"E06000061","North Northamptonshire","2023",368282
+"E06000062","West Northamptonshire","2023",436787
+"E10000007","Derbyshire","2023",813633
+"E10000018","Leicestershire","2023",734236
+"E10000019","Lincolnshire","2023",783984
+"E10000024","Nottinghamshire","2023",846728
+"E06000019","Herefordshire, County of","2023",190045
+"E06000020","Telford and Wrekin","2023",192417
+"E06000021","Stoke-on-Trent","2023",265822
+"E06000051","Shropshire","2023",329558
+"E08000025","Birmingham","2023",1170238
+"E08000026","Coventry","2023",359243
+"E08000027","Dudley","2023",328353
+"E08000028","Sandwell","2023",349834
+"E08000029","Solihull","2023",219710
+"E08000030","Walsall","2023",291237
+"E08000031","Wolverhampton","2023",275601
+"E10000028","Staffordshire","2023",897866
+"E10000031","Warwickshire","2023",620371
+"E10000034","Worcestershire","2023",615661
+"E06000031","Peterborough","2023",221283
+"E06000032","Luton","2023",233640
+"E06000033","Southend-on-Sea","2023",182771
+"E06000034","Thurrock","2023",179280
+"E06000055","Bedford","2023",191575
+"E06000056","Central Bedfordshire","2023",309382
+"E10000003","Cambridgeshire","2023",700296
+"E10000012","Essex","2023",1542488
+"E10000015","Hertfordshire","2023",1220951
+"E10000020","Norfolk","2023",933670
+"E10000029","Suffolk","2023",778012
+"E09000001","City of London","2023",13606
+"E09000002","Barking and Dagenham","2023",226301
+"E09000003","Barnet","2023",398191
+"E09000004","Bexley","2023",252124
+"E09000005","Brent","2023",348751
+"E09000006","Bromley","2023",332482
+"E09000007","Camden","2023",217235
+"E09000008","Croydon","2023",402217
+"E09000009","Ealing","2023",379203
+"E09000010","Enfield","2023",328014
+"E09000011","Greenwich","2023",296420
+"E09000012","Hackney","2023",265411
+"E09000013","Hammersmith and Fulham","2023",187479
+"E09000014","Haringey","2023",263362
+"E09000015","Harrow","2023",266891
+"E09000016","Havering","2023",270305
+"E09000017","Hillingdon","2023",321977
+"E09000018","Hounslow","2023",295221
+"E09000019","Islington","2023",222333
+"E09000020","Kensington and Chelsea","2023",146499
+"E09000021","Kingston upon Thames","2023",170780
+"E09000022","Lambeth","2023",318738
+"E09000023","Lewisham","2023",300225
+"E09000024","Merton","2023",217135
+"E09000025","Newham","2023",368194
+"E09000026","Redbridge","2023",316556
+"E09000027","Richmond upon Thames","2023",196061
+"E09000028","Southwark","2023",313485
+"E09000029","Sutton","2023",212336
+"E09000030","Tower Hamlets","2023",329143
+"E09000031","Waltham Forest","2023",278506
+"E09000032","Wandsworth","2023",333859
+"E09000033","Westminster","2023",210665
+"E06000035","Medway","2023",288003
+"E06000036","Bracknell Forest","2023",129099
+"E06000037","West Berkshire","2023",164189
+"E06000038","Reading","2023",179863
+"E06000039","Slough","2023",163940
+"E06000040","Windsor and Maidenhead","2023",157174
+"E06000041","Wokingham","2023",184561
+"E06000042","Milton Keynes","2023",300173
+"E06000043","Brighton and Hove","2023",281135
+"E06000044","Portsmouth","2023",213976
+"E06000045","Southampton","2023",257387
+"E06000046","Isle of Wight","2023",141281
+"E06000060","Buckinghamshire","2023",569850
+"E10000011","East Sussex","2023",556638
+"E10000014","Hampshire","2023",1433542
+"E10000016","Kent","2023",1617585
+"E10000025","Oxfordshire","2023",751883
+"E10000030","Surrey","2023",1235134
+"E10000032","West Sussex","2023",904033
+"E06000022","Bath and North East Somerset","2023",198264
+"E06000023","Bristol, City of","2023",486376
+"E06000024","North Somerset","2023",221927
+"E06000025","South Gloucestershire","2023",300435
+"E06000026","Plymouth","2023",270605
+"E06000027","Torbay","2023",139744
+"E06000030","Swindon","2023",240218
+"E06000052","Cornwall","2023",579381
+"E06000053","Isles of Scilly","2023",2433
+"E06000054","Wiltshire","2023",519779
+"E06000058","Bournemouth, Christchurch and Poole","2023",406626
+"E06000059","Dorset","2023",386151
+"E06000066","Somerset","2023",582962
+"E10000008","Devon","2023",833527
+"E10000013","Gloucestershire","2023",661724
+"W06000001","Isle of Anglesey","2023",69238
+"W06000002","Gwynedd","2023",120064
+"W06000003","Conwy","2023",114783
+"W06000004","Denbighshire","2023",97375
+"W06000005","Flintshire","2023",155614
+"W06000006","Wrexham","2023",136890
+"W06000008","Ceredigion","2023",72488
+"W06000009","Pembrokeshire","2023",125043
+"W06000010","Carmarthenshire","2023",190381
+"W06000011","Swansea","2023",248959
+"W06000012","Neath Port Talbot","2023",142045
+"W06000013","Bridgend","2023",146900
+"W06000014","Vale of Glamorgan","2023",134771
+"W06000015","Cardiff","2023",379739
+"W06000016","Rhondda Cynon Taf","2023",242091
+"W06000018","Caerphilly","2023",176639
+"W06000019","Blaenau Gwent","2023",67523
+"W06000020","Torfaen","2023",93518
+"W06000021","Monmouthshire","2023",94672
+"W06000022","Newport","2023",165112
+"W06000023","Powys","2023",134645
+"W06000024","Merthyr Tydfil","2023",58841
+"S12000005","Clackmannanshire","2023",52020
+"S12000006","Dumfries and Galloway","2023",145890
+"S12000008","East Ayrshire","2023",120870
+"S12000010","East Lothian","2023",113810
+"S12000011","East Renfrewshire","2023",98760
+"S12000013","Na h-Eileanan Siar","2023",26040
+"S12000014","Falkirk","2023",159020
+"S12000017","Highland","2023",236520
+"S12000018","Inverclyde","2023",78780
+"S12000019","Midlothian","2023",98370
+"S12000020","Moray","2023",94790
+"S12000021","North Ayrshire","2023",133720
+"S12000023","Orkney Islands","2023",22020
+"S12000026","Scottish Borders","2023",116880
+"S12000027","Shetland Islands","2023",23100
+"S12000028","South Ayrshire","2023",111940
+"S12000029","South Lanarkshire","2023",331090
+"S12000030","Stirling","2023",93540
+"S12000033","Aberdeen City","2023",229360
+"S12000034","Aberdeenshire","2023",264610
+"S12000035","Argyll and Bute","2023",87960
+"S12000036","City of Edinburgh","2023",524140
+"S12000038","Renfrewshire","2023",187150
+"S12000039","West Dunbartonshire","2023",88940
+"S12000040","West Lothian","2023",184270
+"S12000041","Angus","2023",114950
+"S12000042","Dundee City","2023",150030
+"S12000045","East Dunbartonshire","2023",109410
+"S12000047","Fife","2023",373570
+"S12000048","Perth and Kinross","2023",152910
+"S12000049","Glasgow City","2023",638760
+"S12000050","North Lanarkshire","2023",342780
+"N09000001","Antrim and Newtownabbey","2023",147298
+"N09000002","Armagh City, Banbridge and Craigavon","2023",221754
+"N09000003","Belfast","2023",350533
+"N09000004","Causeway Coast and Glens","2023",141733
+"N09000005","Derry City and Strabane","2023",150859
+"N09000006","Fermanagh and Omagh","2023",117195
+"N09000007","Lisburn and Castlereagh","2023",150822
+"N09000008","Mid and East Antrim","2023",139840
+"N09000009","Mid Ulster","2023",152006
+"N09000010","Newry, Mourne and Down","2023",183429
+"N09000011","Ards and North Down","2023",164913
+"E06000001","Hartlepool","2024",98180
+"E06000002","Middlesbrough","2024",156161
+"E06000003","Redcar and Cleveland","2024",139228
+"E06000004","Stockton-on-Tees","2024",206800
+"E06000005","Darlington","2024",112489
+"E06000047","County Durham","2024",538011
+"E06000057","Northumberland","2024",331420
+"E08000021","Newcastle upon Tyne","2024",320605
+"E08000022","North Tyneside","2024",215025
+"E08000023","South Tyneside","2024",151393
+"E08000024","Sunderland","2024",288606
+"E08000037","Gateshead","2024",202760
+"E06000006","Halton","2024",131543
+"E06000007","Warrington","2024",215391
+"E06000008","Blackburn with Darwen","2024",162540
+"E06000009","Blackpool","2024",144191
+"E06000049","Cheshire East","2024",421298
+"E06000050","Cheshire West and Chester","2024",371652
+"E06000063","Cumberland","2024",280495
+"E06000064","Westmorland and Furness","2024",230185
+"E08000001","Bolton","2024",310085
+"E08000002","Bury","2024",198921
+"E08000003","Manchester","2024",589670
+"E08000004","Oldham","2024",251560
+"E08000005","Rochdale","2024",235561
+"E08000006","Salford","2024",294348
+"E08000007","Stockport","2024",303929
+"E08000008","Tameside","2024",239643
+"E08000009","Trafford","2024",241025
+"E08000010","Wigan","2024",344922
+"E08000011","Knowsley","2024",162565
+"E08000012","Liverpool","2024",508961
+"E08000013","St. Helens","2024",188861
+"E08000014","Sefton","2024",286281
+"E08000015","Wirral","2024",328873
+"E10000017","Lancashire","2024",1294914
+"E06000010","Kingston upon Hull, City of","2024",275401
+"E06000011","East Riding of Yorkshire","2024",355884
+"E06000012","North East Lincolnshire","2024",159911
+"E06000013","North Lincolnshire","2024",171336
+"E06000014","York","2024",209301
+"E06000065","North Yorkshire","2024",635270
+"E08000016","Barnsley","2024",251770
+"E08000017","Doncaster","2024",319765
+"E08000018","Rotherham","2024",276595
+"E08000019","Sheffield","2024",582493
+"E08000032","Bradford","2024",563605
+"E08000033","Calderdale","2024",210929
+"E08000034","Kirklees","2024",447847
+"E08000035","Leeds","2024",845189
+"E08000036","Wakefield","2024",367666
+"E06000015","Derby","2024",274149
+"E06000016","Leicester","2024",388348
+"E06000017","Rutland","2024",41443
+"E06000018","Nottingham","2024",331077
+"E06000061","North Northamptonshire","2024",373871
+"E06000062","West Northamptonshire","2024",439811
+"E10000007","Derbyshire","2024",822377
+"E10000018","Leicestershire","2024",745573
+"E10000019","Lincolnshire","2024",789502
+"E10000024","Nottinghamshire","2024",857013
+"E06000019","Herefordshire, County of","2024",191047
+"E06000020","Telford and Wrekin","2024",195952
+"E06000021","Stoke-on-Trent","2024",270425
+"E06000051","Shropshire","2024",332455
+"E08000025","Birmingham","2024",1183618
+"E08000026","Coventry","2024",369026
+"E08000027","Dudley","2024",331930
+"E08000028","Sandwell","2024",353860
+"E08000029","Solihull","2024",221242
+"E08000030","Walsall","2024",295678
+"E08000031","Wolverhampton","2024",281251
+"E10000028","Staffordshire","2024",907153
+"E10000031","Warwickshire","2024",632207
+"E10000034","Worcestershire","2024",621360
+"E06000031","Peterborough","2024",223655
+"E06000032","Luton","2024",239090
+"E06000033","Southend-on-Sea","2024",185256
+"E06000034","Thurrock","2024",180989
+"E06000055","Bedford","2024",194976
+"E06000056","Central Bedfordshire","2024",315877
+"E10000003","Cambridgeshire","2024",710317
+"E10000012","Essex","2024",1563365
+"E10000015","Hertfordshire","2024",1236191
+"E10000020","Norfolk","2024",940359
+"E10000029","Suffolk","2024",786231
+"E09000001","City of London","2024",15111
+"E09000002","Barking and Dagenham","2024",232747
+"E09000003","Barnet","2024",405050
+"E09000004","Bexley","2024",256434
+"E09000005","Brent","2024",352976
+"E09000006","Bromley","2024",335319
+"E09000007","Camden","2024",216943
+"E09000008","Croydon","2024",409342
+"E09000009","Ealing","2024",385985
+"E09000010","Enfield","2024",327434
+"E09000011","Greenwich","2024",299528
+"E09000012","Hackney","2024",266758
+"E09000013","Hammersmith and Fulham","2024",188687
+"E09000014","Haringey","2024",263850
+"E09000015","Harrow","2024",270724
+"E09000016","Havering","2024",276274
+"E09000017","Hillingdon","2024",329185
+"E09000018","Hounslow","2024",299424
+"E09000019","Islington","2024",223024
+"E09000020","Kensington and Chelsea","2024",144518
+"E09000021","Kingston upon Thames","2024",172692
+"E09000022","Lambeth","2024",316920
+"E09000023","Lewisham","2024",301255
+"E09000024","Merton","2024",218539
+"E09000025","Newham","2024",374523
+"E09000026","Redbridge","2024",321231
+"E09000027","Richmond upon Thames","2024",196678
+"E09000028","Southwark","2024",314786
+"E09000029","Sutton","2024",214525
+"E09000030","Tower Hamlets","2024",331886
+"E09000031","Waltham Forest","2024",279737
+"E09000032","Wandsworth","2024",337655
+"E09000033","Westminster","2024",209996
+"E06000035","Medway","2024",292655
+"E06000036","Bracknell Forest","2024",130806
+"E06000037","West Berkshire","2024",165112
+"E06000038","Reading","2024",182907
+"E06000039","Slough","2024",167359
+"E06000040","Windsor and Maidenhead","2024",158943
+"E06000041","Wokingham","2024",187200
+"E06000042","Milton Keynes","2024",305884
+"E06000043","Brighton and Hove","2024",283870
+"E06000044","Portsmouth","2024",214321
+"E06000045","Southampton","2024",259424
+"E06000046","Isle of Wight","2024",141660
+"E06000060","Buckinghamshire","2024",578772
+"E10000011","East Sussex","2024",560882
+"E10000014","Hampshire","2024",1447214
+"E10000016","Kent","2024",1639029
+"E10000025","Oxfordshire","2024",763218
+"E10000030","Surrey","2024",1248649
+"E10000032","West Sussex","2024",915037
+"E06000022","Bath and North East Somerset","2024",200028
+"E06000023","Bristol, City of","2024",494399
+"E06000024","North Somerset","2024",224578
+"E06000025","South Gloucestershire","2024",306332
+"E06000026","Plymouth","2024",272067
+"E06000027","Torbay","2024",140126
+"E06000030","Swindon","2024",243875
+"E06000052","Cornwall","2024",583289
+"E06000053","Isles of Scilly","2024",2366
+"E06000054","Wiltshire","2024",523700
+"E06000058","Bournemouth, Christchurch and Poole","2024",408967
+"E06000059","Dorset","2024",389947
+"E06000066","Somerset","2024",588328
+"E10000008","Devon","2024",842313
+"E10000013","Gloucestershire","2024",669380
+"W06000001","Isle of Anglesey","2024",69097
+"W06000002","Gwynedd","2024",120813
+"W06000003","Conwy","2024",114891
+"W06000004","Denbighshire","2024",98202
+"W06000005","Flintshire","2024",155867
+"W06000006","Wrexham","2024",138245
+"W06000008","Ceredigion","2024",72599
+"W06000009","Pembrokeshire","2024",125761
+"W06000010","Carmarthenshire","2024",190800
+"W06000011","Swansea","2024",251304
+"W06000012","Neath Port Talbot","2024",143249
+"W06000013","Bridgend","2024",147530
+"W06000014","Vale of Glamorgan","2024",135743
+"W06000015","Cardiff","2024",383919
+"W06000016","Rhondda Cynon Taf","2024",242844
+"W06000018","Caerphilly","2024",176865
+"W06000019","Blaenau Gwent","2024",67873
+"W06000020","Torfaen","2024",94119
+"W06000021","Monmouthshire","2024",94930
+"W06000022","Newport","2024",167899
+"W06000023","Powys","2024",135059
+"W06000024","Merthyr Tydfil","2024",58972
+"S12000005","Clackmannanshire","2024",52110
+"S12000006","Dumfries and Galloway","2024",145860
+"S12000008","East Ayrshire","2024",121480
+"S12000010","East Lothian","2024",115180
+"S12000011","East Renfrewshire","2024",99830
+"S12000013","Na h-Eileanan Siar","2024",26020
+"S12000014","Falkirk","2024",160020
+"S12000017","Highland","2024",237290
+"S12000018","Inverclyde","2024",78880
+"S12000019","Midlothian","2024",99880
+"S12000020","Moray","2024",95010
+"S12000021","North Ayrshire","2024",134010
+"S12000023","Orkney Islands","2024",22020
+"S12000026","Scottish Borders","2024",116980
+"S12000027","Shetland Islands","2024",23190
+"S12000028","South Ayrshire","2024",112260
+"S12000029","South Lanarkshire","2024",334030
+"S12000030","Stirling","2024",94210
+"S12000033","Aberdeen City","2024",231780
+"S12000034","Aberdeenshire","2024",265080
+"S12000035","Argyll and Bute","2024",87690
+"S12000036","City of Edinburgh","2024",530680
+"S12000038","Renfrewshire","2024",189170
+"S12000039","West Dunbartonshire","2024",89120
+"S12000040","West Lothian","2024",186440
+"S12000041","Angus","2024",114810
+"S12000042","Dundee City","2024",149880
+"S12000045","East Dunbartonshire","2024",109970
+"S12000047","Fife","2024",374760
+"S12000048","Perth and Kinross","2024",154420
+"S12000049","Glasgow City","2024",650300
+"S12000050","North Lanarkshire","2024",344540
+"N09000001","Antrim and Newtownabbey","2024",148100
+"N09000002","Armagh City, Banbridge and Craigavon","2024",222511
+"N09000003","Belfast","2024",352390
+"N09000004","Causeway Coast and Glens","2024",141954
+"N09000005","Derry City and Strabane","2024",152383
+"N09000006","Fermanagh and Omagh","2024",117687
+"N09000007","Lisburn and Castlereagh","2024",151669
+"N09000008","Mid and East Antrim","2024",139913
+"N09000009","Mid Ulster","2024",152718
+"N09000010","Newry, Mourne and Down","2024",183115
+"N09000011","Ards and North Down","2024",165415
